@@ -1,0 +1,6242 @@
+[
+  {
+    "date": "1940-01",
+    "Reggio-Calabria": 10.12,
+    "Milano": -1.76,
+    "Roma": 2.64
+  },
+  {
+    "date": "1940-02",
+    "Reggio-Calabria": 10.51,
+    "Milano": 0.88,
+    "Roma": 6.64
+  },
+  {
+    "date": "1940-03",
+    "Reggio-Calabria": 11.16,
+    "Milano": 6.81,
+    "Roma": 8.55
+  },
+  {
+    "date": "1940-04",
+    "Reggio-Calabria": 13.66,
+    "Milano": 12.37,
+    "Roma": 13.14
+  },
+  {
+    "date": "1940-05",
+    "Reggio-Calabria": 17.96,
+    "Milano": 16.49,
+    "Roma": 17.7
+  },
+  {
+    "date": "1940-06",
+    "Reggio-Calabria": 21.77,
+    "Milano": 19.51,
+    "Roma": 21.41
+  },
+  {
+    "date": "1940-07",
+    "Reggio-Calabria": 25.12,
+    "Milano": 21.24,
+    "Roma": 24.86
+  },
+  {
+    "date": "1940-08",
+    "Reggio-Calabria": 24.89,
+    "Milano": 20.87,
+    "Roma": 24.02
+  },
+  {
+    "date": "1940-09",
+    "Reggio-Calabria": 22.63,
+    "Milano": 18.82,
+    "Roma": 20.72
+  },
+  {
+    "date": "1940-10",
+    "Reggio-Calabria": 20.41,
+    "Milano": 12.15,
+    "Roma": 15.98
+  },
+  {
+    "date": "1940-11",
+    "Reggio-Calabria": 15.41,
+    "Milano": 6.07,
+    "Roma": 10.84
+  },
+  {
+    "date": "1940-12",
+    "Reggio-Calabria": 9.1,
+    "Milano": -0.66,
+    "Roma": 2.04
+  },
+  {
+    "date": "1941-01",
+    "Reggio-Calabria": 10.8,
+    "Milano": -1.75,
+    "Roma": 6.17
+  },
+  {
+    "date": "1941-02",
+    "Reggio-Calabria": 11.94,
+    "Milano": 1.22,
+    "Roma": 7.55
+  },
+  {
+    "date": "1941-03",
+    "Reggio-Calabria": 12.73,
+    "Milano": 7.37,
+    "Roma": 9.24
+  },
+  {
+    "date": "1941-04",
+    "Reggio-Calabria": 14.55,
+    "Milano": 10.46,
+    "Roma": 11.94
+  },
+  {
+    "date": "1941-05",
+    "Reggio-Calabria": 17.85,
+    "Milano": 13.8,
+    "Roma": 15.94
+  },
+  {
+    "date": "1941-06",
+    "Reggio-Calabria": 22.4,
+    "Milano": 20.1,
+    "Roma": 22.61
+  },
+  {
+    "date": "1941-07",
+    "Reggio-Calabria": 25.41,
+    "Milano": 22.82,
+    "Roma": 25.75
+  },
+  {
+    "date": "1941-08",
+    "Reggio-Calabria": 25.62,
+    "Milano": 21.16,
+    "Roma": 24.88
+  },
+  {
+    "date": "1941-09",
+    "Reggio-Calabria": 20.98,
+    "Milano": 17.82,
+    "Roma": 19.62
+  },
+  {
+    "date": "1941-10",
+    "Reggio-Calabria": 18.19,
+    "Milano": 12.15,
+    "Roma": 15.21
+  },
+  {
+    "date": "1941-11",
+    "Reggio-Calabria": 14.33,
+    "Milano": 5.69,
+    "Roma": 10.15
+  },
+  {
+    "date": "1941-12",
+    "Reggio-Calabria": 9.48,
+    "Milano": 1.72,
+    "Roma": 5.03
+  },
+  {
+    "date": "1942-01",
+    "Reggio-Calabria": 7.71,
+    "Milano": -1.6,
+    "Roma": 1.77
+  },
+  {
+    "date": "1942-02",
+    "Reggio-Calabria": 9.9,
+    "Milano": 0.75,
+    "Roma": 5.55
+  },
+  {
+    "date": "1942-03",
+    "Reggio-Calabria": 13.09,
+    "Milano": 8.1,
+    "Roma": 11.03
+  },
+  {
+    "date": "1942-04",
+    "Reggio-Calabria": 16.25,
+    "Milano": 11.78,
+    "Roma": 13.62
+  },
+  {
+    "date": "1942-05",
+    "Reggio-Calabria": 19.06,
+    "Milano": 16.27,
+    "Roma": 17.42
+  },
+  {
+    "date": "1942-06",
+    "Reggio-Calabria": 22.61,
+    "Milano": 19.93,
+    "Roma": 21.56
+  },
+  {
+    "date": "1942-07",
+    "Reggio-Calabria": 24.94,
+    "Milano": 21.58,
+    "Roma": 23.97
+  },
+  {
+    "date": "1942-08",
+    "Reggio-Calabria": 25.01,
+    "Milano": 21.87,
+    "Roma": 25.46
+  },
+  {
+    "date": "1942-09",
+    "Reggio-Calabria": 23.77,
+    "Milano": 21.4,
+    "Roma": 22.96
+  },
+  {
+    "date": "1942-10",
+    "Reggio-Calabria": 19.89,
+    "Milano": 15.29,
+    "Roma": 17.83
+  },
+  {
+    "date": "1942-11",
+    "Reggio-Calabria": 15.21,
+    "Milano": 6.2,
+    "Roma": 10.25
+  },
+  {
+    "date": "1942-12",
+    "Reggio-Calabria": 12.95,
+    "Milano": 3.17,
+    "Roma": 8.73
+  },
+  {
+    "date": "1943-01",
+    "Reggio-Calabria": 10.2,
+    "Milano": 1.14,
+    "Roma": 5.34
+  },
+  {
+    "date": "1943-02",
+    "Reggio-Calabria": 11.51,
+    "Milano": 4.6,
+    "Roma": 8.05
+  },
+  {
+    "date": "1943-03",
+    "Reggio-Calabria": 12.42,
+    "Milano": 8.38,
+    "Roma": 10.62
+  },
+  {
+    "date": "1943-04",
+    "Reggio-Calabria": 15.28,
+    "Milano": 13.51,
+    "Roma": 14.12
+  },
+  {
+    "date": "1943-05",
+    "Reggio-Calabria": 18.62,
+    "Milano": 17.04,
+    "Roma": 18.37
+  },
+  {
+    "date": "1943-06",
+    "Reggio-Calabria": 22.22,
+    "Milano": 19.68,
+    "Roma": 21.9
+  },
+  {
+    "date": "1943-07",
+    "Reggio-Calabria": 26.38,
+    "Milano": 21.72,
+    "Roma": 25.69
+  },
+  {
+    "date": "1943-08",
+    "Reggio-Calabria": 25.75,
+    "Milano": 24.31,
+    "Roma": 26.46
+  },
+  {
+    "date": "1943-09",
+    "Reggio-Calabria": 25.01,
+    "Milano": 20.48,
+    "Roma": 23.2
+  },
+  {
+    "date": "1943-10",
+    "Reggio-Calabria": 20.71,
+    "Milano": 13.68,
+    "Roma": 17.6
+  },
+  {
+    "date": "1943-11",
+    "Reggio-Calabria": 15.92,
+    "Milano": 5.21,
+    "Roma": 11.03
+  },
+  {
+    "date": "1943-12",
+    "Reggio-Calabria": 13.32,
+    "Milano": 5.01,
+    "Roma": 9.49
+  },
+  {
+    "date": "1944-01",
+    "Reggio-Calabria": 11.15,
+    "Milano": 3.01,
+    "Roma": 6.15
+  },
+  {
+    "date": "1944-02",
+    "Reggio-Calabria": 9.91,
+    "Milano": 2.76,
+    "Roma": 5.44
+  },
+  {
+    "date": "1944-03",
+    "Reggio-Calabria": 10.42,
+    "Milano": 5.93,
+    "Roma": 7.79
+  },
+  {
+    "date": "1944-04",
+    "Reggio-Calabria": 15.02,
+    "Milano": 13.22,
+    "Roma": 14.31
+  },
+  {
+    "date": "1944-05",
+    "Reggio-Calabria": 18.94,
+    "Milano": 16.55,
+    "Roma": 18.73
+  },
+  {
+    "date": "1944-06",
+    "Reggio-Calabria": 21.77,
+    "Milano": 19.24,
+    "Roma": 21.46
+  },
+  {
+    "date": "1944-07",
+    "Reggio-Calabria": 24.59,
+    "Milano": 21.82,
+    "Roma": 24.54
+  },
+  {
+    "date": "1944-08",
+    "Reggio-Calabria": 25.81,
+    "Milano": 23.95,
+    "Roma": 25.9
+  },
+  {
+    "date": "1944-09",
+    "Reggio-Calabria": 23.83,
+    "Milano": 18.35,
+    "Roma": 21.54
+  },
+  {
+    "date": "1944-10",
+    "Reggio-Calabria": 19.6,
+    "Milano": 12.08,
+    "Roma": 15.62
+  },
+  {
+    "date": "1944-11",
+    "Reggio-Calabria": 15.0,
+    "Milano": 5.48,
+    "Roma": 10.73
+  },
+  {
+    "date": "1944-12",
+    "Reggio-Calabria": 12.07,
+    "Milano": 1.22,
+    "Roma": 6.97
+  },
+  {
+    "date": "1945-01",
+    "Reggio-Calabria": 9.27,
+    "Milano": -5.39,
+    "Roma": 3.8
+  },
+  {
+    "date": "1945-02",
+    "Reggio-Calabria": 10.18,
+    "Milano": 1.29,
+    "Roma": 6.94
+  },
+  {
+    "date": "1945-03",
+    "Reggio-Calabria": 11.68,
+    "Milano": 8.73,
+    "Roma": 9.42
+  },
+  {
+    "date": "1945-04",
+    "Reggio-Calabria": 15.52,
+    "Milano": 13.01,
+    "Roma": 14.31
+  },
+  {
+    "date": "1945-05",
+    "Reggio-Calabria": 21.06,
+    "Milano": 17.68,
+    "Roma": 20.04
+  },
+  {
+    "date": "1945-06",
+    "Reggio-Calabria": 24.35,
+    "Milano": 21.6,
+    "Roma": 24.77
+  },
+  {
+    "date": "1945-07",
+    "Reggio-Calabria": 26.54,
+    "Milano": 24.37,
+    "Roma": 27.34
+  },
+  {
+    "date": "1945-08",
+    "Reggio-Calabria": 27.56,
+    "Milano": 20.85,
+    "Roma": 25.42
+  },
+  {
+    "date": "1945-09",
+    "Reggio-Calabria": 23.23,
+    "Milano": 18.43,
+    "Roma": 21.8
+  },
+  {
+    "date": "1945-10",
+    "Reggio-Calabria": 18.35,
+    "Milano": 13.17,
+    "Roma": 15.86
+  },
+  {
+    "date": "1945-11",
+    "Reggio-Calabria": 15.52,
+    "Milano": 6.28,
+    "Roma": 10.68
+  },
+  {
+    "date": "1945-12",
+    "Reggio-Calabria": 12.42,
+    "Milano": 3.43,
+    "Roma": 8.02
+  },
+  {
+    "date": "1946-01",
+    "Reggio-Calabria": 11.6,
+    "Milano": -0.56,
+    "Roma": 6.53
+  },
+  {
+    "date": "1946-02",
+    "Reggio-Calabria": 11.17,
+    "Milano": 3.88,
+    "Roma": 7.61
+  },
+  {
+    "date": "1946-03",
+    "Reggio-Calabria": 12.86,
+    "Milano": 8.43,
+    "Roma": 10.54
+  },
+  {
+    "date": "1946-04",
+    "Reggio-Calabria": 15.99,
+    "Milano": 13.13,
+    "Roma": 14.72
+  },
+  {
+    "date": "1946-05",
+    "Reggio-Calabria": 19.35,
+    "Milano": 16.27,
+    "Roma": 18.09
+  },
+  {
+    "date": "1946-06",
+    "Reggio-Calabria": 23.2,
+    "Milano": 19.16,
+    "Roma": 21.73
+  },
+  {
+    "date": "1946-07",
+    "Reggio-Calabria": 26.07,
+    "Milano": 22.82,
+    "Roma": 26.02
+  },
+  {
+    "date": "1946-08",
+    "Reggio-Calabria": 27.34,
+    "Milano": 22.32,
+    "Roma": 26.29
+  },
+  {
+    "date": "1946-09",
+    "Reggio-Calabria": 25.59,
+    "Milano": 19.03,
+    "Roma": 23.32
+  },
+  {
+    "date": "1946-10",
+    "Reggio-Calabria": 20.64,
+    "Milano": 11.75,
+    "Roma": 16.77
+  },
+  {
+    "date": "1946-11",
+    "Reggio-Calabria": 17.32,
+    "Milano": 6.16,
+    "Roma": 12.43
+  },
+  {
+    "date": "1946-12",
+    "Reggio-Calabria": 11.8,
+    "Milano": -2.28,
+    "Roma": 5.78
+  },
+  {
+    "date": "1947-01",
+    "Reggio-Calabria": 10.45,
+    "Milano": -3.9,
+    "Roma": 3.93
+  },
+  {
+    "date": "1947-02",
+    "Reggio-Calabria": 12.69,
+    "Milano": -0.99,
+    "Roma": 8.58
+  },
+  {
+    "date": "1947-03",
+    "Reggio-Calabria": 14.98,
+    "Milano": 6.49,
+    "Roma": 12.28
+  },
+  {
+    "date": "1947-04",
+    "Reggio-Calabria": 15.89,
+    "Milano": 13.16,
+    "Roma": 14.12
+  },
+  {
+    "date": "1947-05",
+    "Reggio-Calabria": 19.53,
+    "Milano": 17.36,
+    "Roma": 18.75
+  },
+  {
+    "date": "1947-06",
+    "Reggio-Calabria": 23.51,
+    "Milano": 20.93,
+    "Roma": 23.35
+  },
+  {
+    "date": "1947-07",
+    "Reggio-Calabria": 26.32,
+    "Milano": 23.89,
+    "Roma": 26.85
+  },
+  {
+    "date": "1947-08",
+    "Reggio-Calabria": 27.25,
+    "Milano": 23.8,
+    "Roma": 26.18
+  },
+  {
+    "date": "1947-09",
+    "Reggio-Calabria": 24.03,
+    "Milano": 20.04,
+    "Roma": 22.13
+  },
+  {
+    "date": "1947-10",
+    "Reggio-Calabria": 19.71,
+    "Milano": 12.87,
+    "Roma": 16.83
+  },
+  {
+    "date": "1947-11",
+    "Reggio-Calabria": 16.18,
+    "Milano": 7.46,
+    "Roma": 12.77
+  },
+  {
+    "date": "1947-12",
+    "Reggio-Calabria": 12.11,
+    "Milano": 0.73,
+    "Roma": 6.71
+  },
+  {
+    "date": "1948-01",
+    "Reggio-Calabria": 12.36,
+    "Milano": 2.77,
+    "Roma": 9.06
+  },
+  {
+    "date": "1948-02",
+    "Reggio-Calabria": 10.94,
+    "Milano": 1.47,
+    "Roma": 6.72
+  },
+  {
+    "date": "1948-03",
+    "Reggio-Calabria": 12.21,
+    "Milano": 8.25,
+    "Roma": 10.45
+  },
+  {
+    "date": "1948-04",
+    "Reggio-Calabria": 14.9,
+    "Milano": 11.99,
+    "Roma": 13.24
+  },
+  {
+    "date": "1948-05",
+    "Reggio-Calabria": 18.97,
+    "Milano": 16.16,
+    "Roma": 17.72
+  },
+  {
+    "date": "1948-06",
+    "Reggio-Calabria": 21.99,
+    "Milano": 19.06,
+    "Roma": 20.67
+  },
+  {
+    "date": "1948-07",
+    "Reggio-Calabria": 24.04,
+    "Milano": 20.01,
+    "Roma": 22.16
+  },
+  {
+    "date": "1948-08",
+    "Reggio-Calabria": 25.75,
+    "Milano": 20.9,
+    "Roma": 24.0
+  },
+  {
+    "date": "1948-09",
+    "Reggio-Calabria": 22.34,
+    "Milano": 17.62,
+    "Roma": 20.51
+  },
+  {
+    "date": "1948-10",
+    "Reggio-Calabria": 20.69,
+    "Milano": 13.0,
+    "Roma": 17.31
+  },
+  {
+    "date": "1948-11",
+    "Reggio-Calabria": 15.37,
+    "Milano": 6.8,
+    "Roma": 10.85
+  },
+  {
+    "date": "1948-12",
+    "Reggio-Calabria": 12.23,
+    "Milano": 2.03,
+    "Roma": 6.02
+  },
+  {
+    "date": "1949-01",
+    "Reggio-Calabria": 11.45,
+    "Milano": 2.82,
+    "Roma": 7.19
+  },
+  {
+    "date": "1949-02",
+    "Reggio-Calabria": 10.59,
+    "Milano": 4.26,
+    "Roma": 6.9
+  },
+  {
+    "date": "1949-03",
+    "Reggio-Calabria": 10.13,
+    "Milano": 6.64,
+    "Roma": 8.08
+  },
+  {
+    "date": "1949-04",
+    "Reggio-Calabria": 15.45,
+    "Milano": 14.56,
+    "Roma": 14.52
+  },
+  {
+    "date": "1949-05",
+    "Reggio-Calabria": 18.62,
+    "Milano": 15.26,
+    "Roma": 17.18
+  },
+  {
+    "date": "1949-06",
+    "Reggio-Calabria": 22.54,
+    "Milano": 19.65,
+    "Roma": 21.52
+  },
+  {
+    "date": "1949-07",
+    "Reggio-Calabria": 25.14,
+    "Milano": 22.74,
+    "Roma": 25.5
+  },
+  {
+    "date": "1949-08",
+    "Reggio-Calabria": 24.57,
+    "Milano": 22.37,
+    "Roma": 24.33
+  },
+  {
+    "date": "1949-09",
+    "Reggio-Calabria": 23.99,
+    "Milano": 20.53,
+    "Roma": 22.72
+  },
+  {
+    "date": "1949-10",
+    "Reggio-Calabria": 19.88,
+    "Milano": 14.93,
+    "Roma": 17.24
+  },
+  {
+    "date": "1949-11",
+    "Reggio-Calabria": 16.1,
+    "Milano": 7.33,
+    "Roma": 11.64
+  },
+  {
+    "date": "1949-12",
+    "Reggio-Calabria": 13.51,
+    "Milano": 2.93,
+    "Roma": 8.51
+  },
+  {
+    "date": "1950-01",
+    "Reggio-Calabria": 10.65,
+    "Milano": 0.49,
+    "Roma": 6.18
+  },
+  {
+    "date": "1950-02",
+    "Reggio-Calabria": 11.65,
+    "Milano": 3.2,
+    "Roma": 8.61
+  },
+  {
+    "date": "1950-03",
+    "Reggio-Calabria": 12.51,
+    "Milano": 8.33,
+    "Roma": 9.96
+  },
+  {
+    "date": "1950-04",
+    "Reggio-Calabria": 15.16,
+    "Milano": 10.12,
+    "Roma": 12.55
+  },
+  {
+    "date": "1950-05",
+    "Reggio-Calabria": 19.91,
+    "Milano": 16.39,
+    "Roma": 17.93
+  },
+  {
+    "date": "1950-06",
+    "Reggio-Calabria": 24.3,
+    "Milano": 21.26,
+    "Roma": 22.88
+  },
+  {
+    "date": "1950-07",
+    "Reggio-Calabria": 26.9,
+    "Milano": 25.8,
+    "Roma": 27.08
+  },
+  {
+    "date": "1950-08",
+    "Reggio-Calabria": 26.52,
+    "Milano": 22.72,
+    "Roma": 25.49
+  },
+  {
+    "date": "1950-09",
+    "Reggio-Calabria": 23.05,
+    "Milano": 18.28,
+    "Roma": 20.62
+  },
+  {
+    "date": "1950-10",
+    "Reggio-Calabria": 19.66,
+    "Milano": 12.85,
+    "Roma": 16.05
+  },
+  {
+    "date": "1950-11",
+    "Reggio-Calabria": 15.7,
+    "Milano": 6.16,
+    "Roma": 11.97
+  },
+  {
+    "date": "1950-12",
+    "Reggio-Calabria": 12.74,
+    "Milano": 1.03,
+    "Roma": 8.21
+  },
+  {
+    "date": "1951-01",
+    "Reggio-Calabria": 11.64,
+    "Milano": 2.26,
+    "Roma": 8.04
+  },
+  {
+    "date": "1951-02",
+    "Reggio-Calabria": 12.15,
+    "Milano": 3.92,
+    "Roma": 9.34
+  },
+  {
+    "date": "1951-03",
+    "Reggio-Calabria": 13.15,
+    "Milano": 5.59,
+    "Roma": 9.75
+  },
+  {
+    "date": "1951-04",
+    "Reggio-Calabria": 14.99,
+    "Milano": 10.76,
+    "Roma": 12.79
+  },
+  {
+    "date": "1951-05",
+    "Reggio-Calabria": 18.22,
+    "Milano": 14.37,
+    "Roma": 16.29
+  },
+  {
+    "date": "1951-06",
+    "Reggio-Calabria": 22.8,
+    "Milano": 19.2,
+    "Roma": 21.46
+  },
+  {
+    "date": "1951-07",
+    "Reggio-Calabria": 25.92,
+    "Milano": 20.98,
+    "Roma": 24.04
+  },
+  {
+    "date": "1951-08",
+    "Reggio-Calabria": 26.45,
+    "Milano": 20.73,
+    "Roma": 24.48
+  },
+  {
+    "date": "1951-09",
+    "Reggio-Calabria": 23.46,
+    "Milano": 18.64,
+    "Roma": 21.7
+  },
+  {
+    "date": "1951-10",
+    "Reggio-Calabria": 18.02,
+    "Milano": 11.33,
+    "Roma": 15.09
+  },
+  {
+    "date": "1951-11",
+    "Reggio-Calabria": 15.98,
+    "Milano": 8.16,
+    "Roma": 12.8
+  },
+  {
+    "date": "1951-12",
+    "Reggio-Calabria": 12.06,
+    "Milano": 1.62,
+    "Roma": 7.74
+  },
+  {
+    "date": "1952-01",
+    "Reggio-Calabria": 10.56,
+    "Milano": -0.36,
+    "Roma": 6.62
+  },
+  {
+    "date": "1952-02",
+    "Reggio-Calabria": 10.06,
+    "Milano": 1.12,
+    "Roma": 6.76
+  },
+  {
+    "date": "1952-03",
+    "Reggio-Calabria": 12.59,
+    "Milano": 6.97,
+    "Roma": 10.02
+  },
+  {
+    "date": "1952-04",
+    "Reggio-Calabria": 15.73,
+    "Milano": 13.01,
+    "Roma": 14.93
+  },
+  {
+    "date": "1952-05",
+    "Reggio-Calabria": 18.95,
+    "Milano": 16.37,
+    "Roma": 17.82
+  },
+  {
+    "date": "1952-06",
+    "Reggio-Calabria": 24.6,
+    "Milano": 21.01,
+    "Roma": 23.31
+  },
+  {
+    "date": "1952-07",
+    "Reggio-Calabria": 26.48,
+    "Milano": 24.73,
+    "Roma": 26.31
+  },
+  {
+    "date": "1952-08",
+    "Reggio-Calabria": 27.04,
+    "Milano": 22.41,
+    "Roma": 24.92
+  },
+  {
+    "date": "1952-09",
+    "Reggio-Calabria": 24.73,
+    "Milano": 15.97,
+    "Roma": 20.25
+  },
+  {
+    "date": "1952-10",
+    "Reggio-Calabria": 19.83,
+    "Milano": 11.14,
+    "Roma": 16.13
+  },
+  {
+    "date": "1952-11",
+    "Reggio-Calabria": 15.06,
+    "Milano": 4.63,
+    "Roma": 10.65
+  },
+  {
+    "date": "1952-12",
+    "Reggio-Calabria": 12.51,
+    "Milano": 0.98,
+    "Roma": 8.4
+  },
+  {
+    "date": "1953-01",
+    "Reggio-Calabria": 9.13,
+    "Milano": -0.17,
+    "Roma": 4.95
+  },
+  {
+    "date": "1953-02",
+    "Reggio-Calabria": 10.63,
+    "Milano": 1.76,
+    "Roma": 6.53
+  },
+  {
+    "date": "1953-03",
+    "Reggio-Calabria": 10.74,
+    "Milano": 7.41,
+    "Roma": 8.91
+  },
+  {
+    "date": "1953-04",
+    "Reggio-Calabria": 15.61,
+    "Milano": 12.28,
+    "Roma": 13.57
+  },
+  {
+    "date": "1953-05",
+    "Reggio-Calabria": 18.21,
+    "Milano": 17.26,
+    "Roma": 17.63
+  },
+  {
+    "date": "1953-06",
+    "Reggio-Calabria": 21.98,
+    "Milano": 17.86,
+    "Roma": 19.61
+  },
+  {
+    "date": "1953-07",
+    "Reggio-Calabria": 25.77,
+    "Milano": 21.13,
+    "Roma": 24.34
+  },
+  {
+    "date": "1953-08",
+    "Reggio-Calabria": 25.17,
+    "Milano": 20.49,
+    "Roma": 23.88
+  },
+  {
+    "date": "1953-09",
+    "Reggio-Calabria": 23.93,
+    "Milano": 17.63,
+    "Roma": 21.55
+  },
+  {
+    "date": "1953-10",
+    "Reggio-Calabria": 20.01,
+    "Milano": 13.69,
+    "Roma": 17.44
+  },
+  {
+    "date": "1953-11",
+    "Reggio-Calabria": 14.4,
+    "Milano": 5.88,
+    "Roma": 10.83
+  },
+  {
+    "date": "1953-12",
+    "Reggio-Calabria": 13.14,
+    "Milano": 4.93,
+    "Roma": 9.55
+  },
+  {
+    "date": "1954-01",
+    "Reggio-Calabria": 9.56,
+    "Milano": -3.29,
+    "Roma": 4.96
+  },
+  {
+    "date": "1954-02",
+    "Reggio-Calabria": 10.38,
+    "Milano": -0.37,
+    "Roma": 6.54
+  },
+  {
+    "date": "1954-03",
+    "Reggio-Calabria": 12.84,
+    "Milano": 7.63,
+    "Roma": 10.93
+  },
+  {
+    "date": "1954-04",
+    "Reggio-Calabria": 13.74,
+    "Milano": 10.58,
+    "Roma": 12.17
+  },
+  {
+    "date": "1954-05",
+    "Reggio-Calabria": 16.86,
+    "Milano": 14.54,
+    "Roma": 15.93
+  },
+  {
+    "date": "1954-06",
+    "Reggio-Calabria": 23.27,
+    "Milano": 18.88,
+    "Roma": 21.29
+  },
+  {
+    "date": "1954-07",
+    "Reggio-Calabria": 23.73,
+    "Milano": 19.71,
+    "Roma": 22.42
+  },
+  {
+    "date": "1954-08",
+    "Reggio-Calabria": 24.51,
+    "Milano": 19.3,
+    "Roma": 22.94
+  },
+  {
+    "date": "1954-09",
+    "Reggio-Calabria": 23.69,
+    "Milano": 17.76,
+    "Roma": 21.6
+  },
+  {
+    "date": "1954-10",
+    "Reggio-Calabria": 18.15,
+    "Milano": 11.9,
+    "Roma": 15.82
+  },
+  {
+    "date": "1954-11",
+    "Reggio-Calabria": 14.62,
+    "Milano": 6.88,
+    "Roma": 11.34
+  },
+  {
+    "date": "1954-12",
+    "Reggio-Calabria": 12.54,
+    "Milano": 3.55,
+    "Roma": 8.29
+  },
+  {
+    "date": "1955-01",
+    "Reggio-Calabria": 13.03,
+    "Milano": 2.69,
+    "Roma": 9.73
+  },
+  {
+    "date": "1955-02",
+    "Reggio-Calabria": 13.13,
+    "Milano": 3.36,
+    "Roma": 9.76
+  },
+  {
+    "date": "1955-03",
+    "Reggio-Calabria": 12.72,
+    "Milano": 5.81,
+    "Roma": 9.81
+  },
+  {
+    "date": "1955-04",
+    "Reggio-Calabria": 13.98,
+    "Milano": 11.75,
+    "Roma": 12.73
+  },
+  {
+    "date": "1955-05",
+    "Reggio-Calabria": 18.93,
+    "Milano": 15.44,
+    "Roma": 17.55
+  },
+  {
+    "date": "1955-06",
+    "Reggio-Calabria": 22.84,
+    "Milano": 19.02,
+    "Roma": 21.3
+  },
+  {
+    "date": "1955-07",
+    "Reggio-Calabria": 25.15,
+    "Milano": 22.08,
+    "Roma": 24.54
+  },
+  {
+    "date": "1955-08",
+    "Reggio-Calabria": 24.4,
+    "Milano": 19.82,
+    "Roma": 23.64
+  },
+  {
+    "date": "1955-09",
+    "Reggio-Calabria": 21.73,
+    "Milano": 16.85,
+    "Roma": 20.4
+  },
+  {
+    "date": "1955-10",
+    "Reggio-Calabria": 18.32,
+    "Milano": 11.71,
+    "Roma": 15.56
+  },
+  {
+    "date": "1955-11",
+    "Reggio-Calabria": 14.87,
+    "Milano": 6.0,
+    "Roma": 11.07
+  },
+  {
+    "date": "1955-12",
+    "Reggio-Calabria": 13.09,
+    "Milano": 3.86,
+    "Roma": 10.21
+  },
+  {
+    "date": "1956-01",
+    "Reggio-Calabria": 11.39,
+    "Milano": 1.31,
+    "Roma": 8.14
+  },
+  {
+    "date": "1956-02",
+    "Reggio-Calabria": 8.64,
+    "Milano": -6.05,
+    "Roma": 1.58
+  },
+  {
+    "date": "1956-03",
+    "Reggio-Calabria": 11.1,
+    "Milano": 5.61,
+    "Roma": 8.17
+  },
+  {
+    "date": "1956-04",
+    "Reggio-Calabria": 14.14,
+    "Milano": 9.41,
+    "Roma": 11.82
+  },
+  {
+    "date": "1956-05",
+    "Reggio-Calabria": 17.77,
+    "Milano": 16.02,
+    "Roma": 16.61
+  },
+  {
+    "date": "1956-06",
+    "Reggio-Calabria": 20.78,
+    "Milano": 17.99,
+    "Roma": 18.63
+  },
+  {
+    "date": "1956-07",
+    "Reggio-Calabria": 25.15,
+    "Milano": 20.87,
+    "Roma": 23.56
+  },
+  {
+    "date": "1956-08",
+    "Reggio-Calabria": 26.5,
+    "Milano": 20.74,
+    "Roma": 24.75
+  },
+  {
+    "date": "1956-09",
+    "Reggio-Calabria": 23.9,
+    "Milano": 18.21,
+    "Roma": 21.89
+  },
+  {
+    "date": "1956-10",
+    "Reggio-Calabria": 17.8,
+    "Milano": 10.99,
+    "Roma": 14.5
+  },
+  {
+    "date": "1956-11",
+    "Reggio-Calabria": 14.51,
+    "Milano": 4.96,
+    "Roma": 10.02
+  },
+  {
+    "date": "1956-12",
+    "Reggio-Calabria": 11.43,
+    "Milano": 1.88,
+    "Roma": 6.25
+  },
+  {
+    "date": "1957-01",
+    "Reggio-Calabria": 10.41,
+    "Milano": 0.37,
+    "Roma": 5.8
+  },
+  {
+    "date": "1957-02",
+    "Reggio-Calabria": 11.92,
+    "Milano": 4.76,
+    "Roma": 9.14
+  },
+  {
+    "date": "1957-03",
+    "Reggio-Calabria": 12.38,
+    "Milano": 8.58,
+    "Roma": 10.07
+  },
+  {
+    "date": "1957-04",
+    "Reggio-Calabria": 15.08,
+    "Milano": 11.19,
+    "Roma": 13.05
+  },
+  {
+    "date": "1957-05",
+    "Reggio-Calabria": 17.46,
+    "Milano": 13.42,
+    "Roma": 15.54
+  },
+  {
+    "date": "1957-06",
+    "Reggio-Calabria": 24.09,
+    "Milano": 19.06,
+    "Roma": 21.63
+  },
+  {
+    "date": "1957-07",
+    "Reggio-Calabria": 24.59,
+    "Milano": 21.48,
+    "Roma": 24.07
+  },
+  {
+    "date": "1957-08",
+    "Reggio-Calabria": 25.65,
+    "Milano": 20.37,
+    "Roma": 23.81
+  },
+  {
+    "date": "1957-09",
+    "Reggio-Calabria": 21.88,
+    "Milano": 17.46,
+    "Roma": 20.06
+  },
+  {
+    "date": "1957-10",
+    "Reggio-Calabria": 19.55,
+    "Milano": 12.39,
+    "Roma": 17.4
+  },
+  {
+    "date": "1957-11",
+    "Reggio-Calabria": 15.4,
+    "Milano": 7.51,
+    "Roma": 12.38
+  },
+  {
+    "date": "1957-12",
+    "Reggio-Calabria": 11.39,
+    "Milano": 1.67,
+    "Roma": 7.84
+  },
+  {
+    "date": "1958-01",
+    "Reggio-Calabria": 10.4,
+    "Milano": 0.47,
+    "Roma": 6.95
+  },
+  {
+    "date": "1958-02",
+    "Reggio-Calabria": 11.66,
+    "Milano": 4.76,
+    "Roma": 9.28
+  },
+  {
+    "date": "1958-03",
+    "Reggio-Calabria": 11.97,
+    "Milano": 3.93,
+    "Roma": 8.31
+  },
+  {
+    "date": "1958-04",
+    "Reggio-Calabria": 13.25,
+    "Milano": 8.64,
+    "Roma": 11.29
+  },
+  {
+    "date": "1958-05",
+    "Reggio-Calabria": 18.74,
+    "Milano": 17.45,
+    "Roma": 17.42
+  },
+  {
+    "date": "1958-06",
+    "Reggio-Calabria": 22.04,
+    "Milano": 18.75,
+    "Roma": 20.32
+  },
+  {
+    "date": "1958-07",
+    "Reggio-Calabria": 24.27,
+    "Milano": 21.92,
+    "Roma": 23.28
+  },
+  {
+    "date": "1958-08",
+    "Reggio-Calabria": 25.92,
+    "Milano": 22.05,
+    "Roma": 24.89
+  },
+  {
+    "date": "1958-09",
+    "Reggio-Calabria": 22.46,
+    "Milano": 18.83,
+    "Roma": 20.92
+  },
+  {
+    "date": "1958-10",
+    "Reggio-Calabria": 19.12,
+    "Milano": 12.51,
+    "Roma": 16.36
+  },
+  {
+    "date": "1958-11",
+    "Reggio-Calabria": 15.76,
+    "Milano": 7.99,
+    "Roma": 12.64
+  },
+  {
+    "date": "1958-12",
+    "Reggio-Calabria": 13.52,
+    "Milano": 2.95,
+    "Roma": 9.81
+  },
+  {
+    "date": "1959-01",
+    "Reggio-Calabria": 10.17,
+    "Milano": 1.47,
+    "Roma": 6.81
+  },
+  {
+    "date": "1959-02",
+    "Reggio-Calabria": 10.52,
+    "Milano": 3.39,
+    "Roma": 8.37
+  },
+  {
+    "date": "1959-03",
+    "Reggio-Calabria": 13.37,
+    "Milano": 9.18,
+    "Roma": 11.5
+  },
+  {
+    "date": "1959-04",
+    "Reggio-Calabria": 14.42,
+    "Milano": 11.36,
+    "Roma": 12.75
+  },
+  {
+    "date": "1959-05",
+    "Reggio-Calabria": 17.62,
+    "Milano": 15.53,
+    "Roma": 16.26
+  },
+  {
+    "date": "1959-06",
+    "Reggio-Calabria": 21.74,
+    "Milano": 19.54,
+    "Roma": 20.67
+  },
+  {
+    "date": "1959-07",
+    "Reggio-Calabria": 24.71,
+    "Milano": 22.84,
+    "Roma": 25.11
+  },
+  {
+    "date": "1959-08",
+    "Reggio-Calabria": 25.3,
+    "Milano": 20.84,
+    "Roma": 23.69
+  },
+  {
+    "date": "1959-09",
+    "Reggio-Calabria": 22.9,
+    "Milano": 17.18,
+    "Roma": 19.8
+  },
+  {
+    "date": "1959-10",
+    "Reggio-Calabria": 17.69,
+    "Milano": 11.26,
+    "Roma": 15.02
+  },
+  {
+    "date": "1959-11",
+    "Reggio-Calabria": 15.01,
+    "Milano": 6.35,
+    "Roma": 11.65
+  },
+  {
+    "date": "1959-12",
+    "Reggio-Calabria": 12.77,
+    "Milano": 2.89,
+    "Roma": 9.41
+  },
+  {
+    "date": "1960-01",
+    "Reggio-Calabria": 11.01,
+    "Milano": -0.66,
+    "Roma": 7.78
+  },
+  {
+    "date": "1960-02",
+    "Reggio-Calabria": 12.26,
+    "Milano": 1.22,
+    "Roma": 8.83
+  },
+  {
+    "date": "1960-03",
+    "Reggio-Calabria": 12.83,
+    "Milano": 6.78,
+    "Roma": 10.54
+  },
+  {
+    "date": "1960-04",
+    "Reggio-Calabria": 14.4,
+    "Milano": 11.57,
+    "Roma": 12.59
+  },
+  {
+    "date": "1960-05",
+    "Reggio-Calabria": 18.68,
+    "Milano": 16.17,
+    "Roma": 17.16
+  },
+  {
+    "date": "1960-06",
+    "Reggio-Calabria": 22.98,
+    "Milano": 20.27,
+    "Roma": 22.09
+  },
+  {
+    "date": "1960-07",
+    "Reggio-Calabria": 24.75,
+    "Milano": 20.13,
+    "Roma": 23.12
+  },
+  {
+    "date": "1960-08",
+    "Reggio-Calabria": 25.73,
+    "Milano": 20.17,
+    "Roma": 23.85
+  },
+  {
+    "date": "1960-09",
+    "Reggio-Calabria": 21.59,
+    "Milano": 15.86,
+    "Roma": 19.5
+  },
+  {
+    "date": "1960-10",
+    "Reggio-Calabria": 19.93,
+    "Milano": 11.47,
+    "Roma": 16.36
+  },
+  {
+    "date": "1960-11",
+    "Reggio-Calabria": 16.63,
+    "Milano": 6.94,
+    "Roma": 12.89
+  },
+  {
+    "date": "1960-12",
+    "Reggio-Calabria": 12.92,
+    "Milano": 2.89,
+    "Roma": 8.74
+  },
+  {
+    "date": "1961-01",
+    "Reggio-Calabria": 11.01,
+    "Milano": -1.66,
+    "Roma": 7.21
+  },
+  {
+    "date": "1961-02",
+    "Reggio-Calabria": 10.87,
+    "Milano": 4.65,
+    "Roma": 8.45
+  },
+  {
+    "date": "1961-03",
+    "Reggio-Calabria": 12.28,
+    "Milano": 9.05,
+    "Roma": 10.68
+  },
+  {
+    "date": "1961-04",
+    "Reggio-Calabria": 16.41,
+    "Milano": 13.86,
+    "Roma": 15.15
+  },
+  {
+    "date": "1961-05",
+    "Reggio-Calabria": 18.69,
+    "Milano": 15.15,
+    "Roma": 16.86
+  },
+  {
+    "date": "1961-06",
+    "Reggio-Calabria": 22.41,
+    "Milano": 19.65,
+    "Roma": 21.36
+  },
+  {
+    "date": "1961-07",
+    "Reggio-Calabria": 25.41,
+    "Milano": 20.68,
+    "Roma": 24.27
+  },
+  {
+    "date": "1961-08",
+    "Reggio-Calabria": 25.09,
+    "Milano": 22.12,
+    "Roma": 24.73
+  },
+  {
+    "date": "1961-09",
+    "Reggio-Calabria": 23.81,
+    "Milano": 20.92,
+    "Roma": 22.6
+  },
+  {
+    "date": "1961-10",
+    "Reggio-Calabria": 19.4,
+    "Milano": 13.44,
+    "Roma": 16.64
+  },
+  {
+    "date": "1961-11",
+    "Reggio-Calabria": 16.34,
+    "Milano": 7.12,
+    "Roma": 12.15
+  },
+  {
+    "date": "1961-12",
+    "Reggio-Calabria": 12.43,
+    "Milano": 1.85,
+    "Roma": 8.38
+  },
+  {
+    "date": "1962-01",
+    "Reggio-Calabria": 11.93,
+    "Milano": 2.12,
+    "Roma": 8.27
+  },
+  {
+    "date": "1962-02",
+    "Reggio-Calabria": 10.19,
+    "Milano": 2.54,
+    "Roma": 6.89
+  },
+  {
+    "date": "1962-03",
+    "Reggio-Calabria": 12.44,
+    "Milano": 3.8,
+    "Roma": 8.72
+  },
+  {
+    "date": "1962-04",
+    "Reggio-Calabria": 14.89,
+    "Milano": 10.8,
+    "Roma": 13.24
+  },
+  {
+    "date": "1962-05",
+    "Reggio-Calabria": 18.88,
+    "Milano": 14.46,
+    "Roma": 16.43
+  },
+  {
+    "date": "1962-06",
+    "Reggio-Calabria": 21.63,
+    "Milano": 18.41,
+    "Roma": 20.53
+  },
+  {
+    "date": "1962-07",
+    "Reggio-Calabria": 25.88,
+    "Milano": 21.75,
+    "Roma": 24.25
+  },
+  {
+    "date": "1962-08",
+    "Reggio-Calabria": 25.8,
+    "Milano": 24.48,
+    "Roma": 25.76
+  },
+  {
+    "date": "1962-09",
+    "Reggio-Calabria": 23.72,
+    "Milano": 19.14,
+    "Roma": 21.6
+  },
+  {
+    "date": "1962-10",
+    "Reggio-Calabria": 19.69,
+    "Milano": 13.13,
+    "Roma": 16.85
+  },
+  {
+    "date": "1962-11",
+    "Reggio-Calabria": 15.27,
+    "Milano": 5.41,
+    "Roma": 11.13
+  },
+  {
+    "date": "1962-12",
+    "Reggio-Calabria": 11.46,
+    "Milano": -0.46,
+    "Roma": 6.33
+  },
+  {
+    "date": "1963-01",
+    "Reggio-Calabria": 10.0,
+    "Milano": -3.4,
+    "Roma": 5.51
+  },
+  {
+    "date": "1963-02",
+    "Reggio-Calabria": 10.31,
+    "Milano": -2.53,
+    "Roma": 6.38
+  },
+  {
+    "date": "1963-03",
+    "Reggio-Calabria": 11.3,
+    "Milano": 5.54,
+    "Roma": 8.64
+  },
+  {
+    "date": "1963-04",
+    "Reggio-Calabria": 14.5,
+    "Milano": 11.78,
+    "Roma": 13.11
+  },
+  {
+    "date": "1963-05",
+    "Reggio-Calabria": 17.28,
+    "Milano": 15.19,
+    "Roma": 16.91
+  },
+  {
+    "date": "1963-06",
+    "Reggio-Calabria": 22.17,
+    "Milano": 18.7,
+    "Roma": 20.8
+  },
+  {
+    "date": "1963-07",
+    "Reggio-Calabria": 25.83,
+    "Milano": 21.95,
+    "Roma": 25.22
+  },
+  {
+    "date": "1963-08",
+    "Reggio-Calabria": 25.79,
+    "Milano": 19.73,
+    "Roma": 23.52
+  },
+  {
+    "date": "1963-09",
+    "Reggio-Calabria": 23.23,
+    "Milano": 17.5,
+    "Roma": 20.68
+  },
+  {
+    "date": "1963-10",
+    "Reggio-Calabria": 18.17,
+    "Milano": 11.88,
+    "Roma": 15.35
+  },
+  {
+    "date": "1963-11",
+    "Reggio-Calabria": 16.83,
+    "Milano": 8.84,
+    "Roma": 14.43
+  },
+  {
+    "date": "1963-12",
+    "Reggio-Calabria": 14.04,
+    "Milano": -0.38,
+    "Roma": 9.24
+  },
+  {
+    "date": "1964-01",
+    "Reggio-Calabria": 10.03,
+    "Milano": -1.75,
+    "Roma": 5.35
+  },
+  {
+    "date": "1964-02",
+    "Reggio-Calabria": 11.12,
+    "Milano": 3.05,
+    "Roma": 7.41
+  },
+  {
+    "date": "1964-03",
+    "Reggio-Calabria": 13.54,
+    "Milano": 5.67,
+    "Roma": 10.63
+  },
+  {
+    "date": "1964-04",
+    "Reggio-Calabria": 14.78,
+    "Milano": 12.06,
+    "Roma": 12.9
+  },
+  {
+    "date": "1964-05",
+    "Reggio-Calabria": 18.8,
+    "Milano": 17.04,
+    "Roma": 17.95
+  },
+  {
+    "date": "1964-06",
+    "Reggio-Calabria": 23.35,
+    "Milano": 20.88,
+    "Roma": 22.57
+  },
+  {
+    "date": "1964-07",
+    "Reggio-Calabria": 25.07,
+    "Milano": 22.36,
+    "Roma": 24.74
+  },
+  {
+    "date": "1964-08",
+    "Reggio-Calabria": 25.21,
+    "Milano": 20.77,
+    "Roma": 23.58
+  },
+  {
+    "date": "1964-09",
+    "Reggio-Calabria": 22.12,
+    "Milano": 17.88,
+    "Roma": 20.36
+  },
+  {
+    "date": "1964-10",
+    "Reggio-Calabria": 18.58,
+    "Milano": 11.71,
+    "Roma": 15.52
+  },
+  {
+    "date": "1964-11",
+    "Reggio-Calabria": 15.43,
+    "Milano": 7.37,
+    "Roma": 12.31
+  },
+  {
+    "date": "1964-12",
+    "Reggio-Calabria": 12.4,
+    "Milano": 2.47,
+    "Roma": 8.26
+  },
+  {
+    "date": "1965-01",
+    "Reggio-Calabria": 11.33,
+    "Milano": 0.74,
+    "Roma": 7.08
+  },
+  {
+    "date": "1965-02",
+    "Reggio-Calabria": 8.64,
+    "Milano": 1.37,
+    "Roma": 4.34
+  },
+  {
+    "date": "1965-03",
+    "Reggio-Calabria": 12.04,
+    "Milano": 5.85,
+    "Roma": 9.9
+  },
+  {
+    "date": "1965-04",
+    "Reggio-Calabria": 13.67,
+    "Milano": 10.84,
+    "Roma": 11.6
+  },
+  {
+    "date": "1965-05",
+    "Reggio-Calabria": 18.37,
+    "Milano": 15.58,
+    "Roma": 16.17
+  },
+  {
+    "date": "1965-06",
+    "Reggio-Calabria": 22.48,
+    "Milano": 19.62,
+    "Roma": 21.0
+  },
+  {
+    "date": "1965-07",
+    "Reggio-Calabria": 26.91,
+    "Milano": 21.1,
+    "Roma": 24.69
+  },
+  {
+    "date": "1965-08",
+    "Reggio-Calabria": 24.98,
+    "Milano": 20.04,
+    "Roma": 23.25
+  },
+  {
+    "date": "1965-09",
+    "Reggio-Calabria": 22.39,
+    "Milano": 15.63,
+    "Roma": 19.02
+  },
+  {
+    "date": "1965-10",
+    "Reggio-Calabria": 18.64,
+    "Milano": 11.63,
+    "Roma": 16.11
+  },
+  {
+    "date": "1965-11",
+    "Reggio-Calabria": 15.94,
+    "Milano": 5.94,
+    "Roma": 13.18
+  },
+  {
+    "date": "1965-12",
+    "Reggio-Calabria": 12.93,
+    "Milano": 1.44,
+    "Roma": 9.59
+  },
+  {
+    "date": "1966-01",
+    "Reggio-Calabria": 10.84,
+    "Milano": -1.13,
+    "Roma": 6.08
+  },
+  {
+    "date": "1966-02",
+    "Reggio-Calabria": 12.47,
+    "Milano": 6.18,
+    "Roma": 10.6
+  },
+  {
+    "date": "1966-03",
+    "Reggio-Calabria": 11.42,
+    "Milano": 7.13,
+    "Roma": 9.25
+  },
+  {
+    "date": "1966-04",
+    "Reggio-Calabria": 15.18,
+    "Milano": 12.3,
+    "Roma": 13.68
+  },
+  {
+    "date": "1966-05",
+    "Reggio-Calabria": 17.79,
+    "Milano": 16.25,
+    "Roma": 16.97
+  },
+  {
+    "date": "1966-06",
+    "Reggio-Calabria": 23.29,
+    "Milano": 21.04,
+    "Roma": 22.42
+  },
+  {
+    "date": "1966-07",
+    "Reggio-Calabria": 24.94,
+    "Milano": 20.53,
+    "Roma": 22.63
+  },
+  {
+    "date": "1966-08",
+    "Reggio-Calabria": 25.72,
+    "Milano": 19.47,
+    "Roma": 23.36
+  },
+  {
+    "date": "1966-09",
+    "Reggio-Calabria": 22.72,
+    "Milano": 18.37,
+    "Roma": 20.9
+  },
+  {
+    "date": "1966-10",
+    "Reggio-Calabria": 20.65,
+    "Milano": 14.43,
+    "Roma": 17.45
+  },
+  {
+    "date": "1966-11",
+    "Reggio-Calabria": 14.37,
+    "Milano": 4.49,
+    "Roma": 9.92
+  },
+  {
+    "date": "1966-12",
+    "Reggio-Calabria": 11.57,
+    "Milano": 0.83,
+    "Roma": 7.14
+  },
+  {
+    "date": "1967-01",
+    "Reggio-Calabria": 10.41,
+    "Milano": 0.65,
+    "Roma": 5.34
+  },
+  {
+    "date": "1967-02",
+    "Reggio-Calabria": 10.76,
+    "Milano": 1.85,
+    "Roma": 7.92
+  },
+  {
+    "date": "1967-03",
+    "Reggio-Calabria": 12.16,
+    "Milano": 8.84,
+    "Roma": 10.58
+  },
+  {
+    "date": "1967-04",
+    "Reggio-Calabria": 14.18,
+    "Milano": 10.32,
+    "Roma": 12.6
+  },
+  {
+    "date": "1967-05",
+    "Reggio-Calabria": 18.56,
+    "Milano": 15.48,
+    "Roma": 16.95
+  },
+  {
+    "date": "1967-06",
+    "Reggio-Calabria": 20.72,
+    "Milano": 18.32,
+    "Roma": 19.25
+  },
+  {
+    "date": "1967-07",
+    "Reggio-Calabria": 25.4,
+    "Milano": 22.95,
+    "Roma": 25.1
+  },
+  {
+    "date": "1967-08",
+    "Reggio-Calabria": 26.29,
+    "Milano": 20.66,
+    "Roma": 24.94
+  },
+  {
+    "date": "1967-09",
+    "Reggio-Calabria": 22.26,
+    "Milano": 16.96,
+    "Roma": 19.86
+  },
+  {
+    "date": "1967-10",
+    "Reggio-Calabria": 20.07,
+    "Milano": 13.56,
+    "Roma": 17.64
+  },
+  {
+    "date": "1967-11",
+    "Reggio-Calabria": 16.42,
+    "Milano": 7.55,
+    "Roma": 13.12
+  },
+  {
+    "date": "1967-12",
+    "Reggio-Calabria": 11.99,
+    "Milano": 1.37,
+    "Roma": 7.96
+  },
+  {
+    "date": "1968-01",
+    "Reggio-Calabria": 9.75,
+    "Milano": -0.47,
+    "Roma": 5.2
+  },
+  {
+    "date": "1968-02",
+    "Reggio-Calabria": 12.01,
+    "Milano": 4.17,
+    "Roma": 9.43
+  },
+  {
+    "date": "1968-03",
+    "Reggio-Calabria": 12.01,
+    "Milano": 7.44,
+    "Roma": 10.04
+  },
+  {
+    "date": "1968-04",
+    "Reggio-Calabria": 15.96,
+    "Milano": 12.35,
+    "Roma": 14.33
+  },
+  {
+    "date": "1968-05",
+    "Reggio-Calabria": 19.89,
+    "Milano": 14.65,
+    "Roma": 17.89
+  },
+  {
+    "date": "1968-06",
+    "Reggio-Calabria": 21.86,
+    "Milano": 18.19,
+    "Roma": 20.25
+  },
+  {
+    "date": "1968-07",
+    "Reggio-Calabria": 25.11,
+    "Milano": 20.72,
+    "Roma": 23.46
+  },
+  {
+    "date": "1968-08",
+    "Reggio-Calabria": 24.48,
+    "Milano": 18.87,
+    "Roma": 21.82
+  },
+  {
+    "date": "1968-09",
+    "Reggio-Calabria": 22.27,
+    "Milano": 16.67,
+    "Roma": 19.56
+  },
+  {
+    "date": "1968-10",
+    "Reggio-Calabria": 19.0,
+    "Milano": 13.32,
+    "Roma": 15.98
+  },
+  {
+    "date": "1968-11",
+    "Reggio-Calabria": 15.85,
+    "Milano": 6.3,
+    "Roma": 11.38
+  },
+  {
+    "date": "1968-12",
+    "Reggio-Calabria": 12.47,
+    "Milano": 0.61,
+    "Roma": 7.99
+  },
+  {
+    "date": "1969-01",
+    "Reggio-Calabria": 10.67,
+    "Milano": -0.5,
+    "Roma": 6.81
+  },
+  {
+    "date": "1969-02",
+    "Reggio-Calabria": 11.36,
+    "Milano": 0.51,
+    "Roma": 7.74
+  },
+  {
+    "date": "1969-03",
+    "Reggio-Calabria": 12.54,
+    "Milano": 6.74,
+    "Roma": 9.92
+  },
+  {
+    "date": "1969-04",
+    "Reggio-Calabria": 14.33,
+    "Milano": 10.4,
+    "Roma": 12.35
+  },
+  {
+    "date": "1969-05",
+    "Reggio-Calabria": 19.54,
+    "Milano": 16.5,
+    "Roma": 17.96
+  },
+  {
+    "date": "1969-06",
+    "Reggio-Calabria": 20.89,
+    "Milano": 17.76,
+    "Roma": 19.47
+  },
+  {
+    "date": "1969-07",
+    "Reggio-Calabria": 23.32,
+    "Milano": 22.1,
+    "Roma": 22.93
+  },
+  {
+    "date": "1969-08",
+    "Reggio-Calabria": 24.94,
+    "Milano": 21.03,
+    "Roma": 22.96
+  },
+  {
+    "date": "1969-09",
+    "Reggio-Calabria": 22.9,
+    "Milano": 17.57,
+    "Roma": 20.45
+  },
+  {
+    "date": "1969-10",
+    "Reggio-Calabria": 18.23,
+    "Milano": 13.19,
+    "Roma": 16.94
+  },
+  {
+    "date": "1969-11",
+    "Reggio-Calabria": 16.41,
+    "Milano": 6.95,
+    "Roma": 13.16
+  },
+  {
+    "date": "1969-12",
+    "Reggio-Calabria": 11.45,
+    "Milano": -0.03,
+    "Roma": 6.35
+  },
+  {
+    "date": "1970-01",
+    "Reggio-Calabria": 12.36,
+    "Milano": 1.25,
+    "Roma": 8.92
+  },
+  {
+    "date": "1970-02",
+    "Reggio-Calabria": 11.5,
+    "Milano": 1.87,
+    "Roma": 7.78
+  },
+  {
+    "date": "1970-03",
+    "Reggio-Calabria": 12.21,
+    "Milano": 3.99,
+    "Roma": 9.23
+  },
+  {
+    "date": "1970-04",
+    "Reggio-Calabria": 14.67,
+    "Milano": 9.86,
+    "Roma": 12.45
+  },
+  {
+    "date": "1970-05",
+    "Reggio-Calabria": 16.66,
+    "Milano": 13.91,
+    "Roma": 15.23
+  },
+  {
+    "date": "1970-06",
+    "Reggio-Calabria": 22.28,
+    "Milano": 19.72,
+    "Roma": 21.34
+  },
+  {
+    "date": "1970-07",
+    "Reggio-Calabria": 24.34,
+    "Milano": 21.73,
+    "Roma": 23.63
+  },
+  {
+    "date": "1970-08",
+    "Reggio-Calabria": 25.76,
+    "Milano": 21.41,
+    "Roma": 23.8
+  },
+  {
+    "date": "1970-09",
+    "Reggio-Calabria": 23.28,
+    "Milano": 18.65,
+    "Roma": 21.48
+  },
+  {
+    "date": "1970-10",
+    "Reggio-Calabria": 18.52,
+    "Milano": 11.78,
+    "Roma": 15.5
+  },
+  {
+    "date": "1970-11",
+    "Reggio-Calabria": 15.51,
+    "Milano": 7.11,
+    "Roma": 12.42
+  },
+  {
+    "date": "1970-12",
+    "Reggio-Calabria": 13.04,
+    "Milano": 0.75,
+    "Roma": 8.06
+  },
+  {
+    "date": "1971-01",
+    "Reggio-Calabria": 11.6,
+    "Milano": -1.3,
+    "Roma": 7.77
+  },
+  {
+    "date": "1971-02",
+    "Reggio-Calabria": 10.38,
+    "Milano": 3.34,
+    "Roma": 7.37
+  },
+  {
+    "date": "1971-03",
+    "Reggio-Calabria": 10.67,
+    "Milano": 4.3,
+    "Roma": 7.31
+  },
+  {
+    "date": "1971-04",
+    "Reggio-Calabria": 15.14,
+    "Milano": 12.43,
+    "Roma": 13.41
+  },
+  {
+    "date": "1971-05",
+    "Reggio-Calabria": 18.6,
+    "Milano": 15.47,
+    "Roma": 16.96
+  },
+  {
+    "date": "1971-06",
+    "Reggio-Calabria": 21.57,
+    "Milano": 17.65,
+    "Roma": 19.29
+  },
+  {
+    "date": "1971-07",
+    "Reggio-Calabria": 24.37,
+    "Milano": 22.25,
+    "Roma": 23.48
+  },
+  {
+    "date": "1971-08",
+    "Reggio-Calabria": 26.79,
+    "Milano": 22.79,
+    "Roma": 25.81
+  },
+  {
+    "date": "1971-09",
+    "Reggio-Calabria": 21.62,
+    "Milano": 17.0,
+    "Roma": 19.22
+  },
+  {
+    "date": "1971-10",
+    "Reggio-Calabria": 17.4,
+    "Milano": 12.45,
+    "Roma": 14.89
+  },
+  {
+    "date": "1971-11",
+    "Reggio-Calabria": 14.28,
+    "Milano": 6.57,
+    "Roma": 10.6
+  },
+  {
+    "date": "1971-12",
+    "Reggio-Calabria": 11.96,
+    "Milano": 3.08,
+    "Roma": 7.55
+  },
+  {
+    "date": "1972-01",
+    "Reggio-Calabria": 11.25,
+    "Milano": 1.41,
+    "Roma": 7.45
+  },
+  {
+    "date": "1972-02",
+    "Reggio-Calabria": 11.81,
+    "Milano": 4.98,
+    "Roma": 9.03
+  },
+  {
+    "date": "1972-03",
+    "Reggio-Calabria": 13.35,
+    "Milano": 8.73,
+    "Roma": 11.57
+  },
+  {
+    "date": "1972-04",
+    "Reggio-Calabria": 14.51,
+    "Milano": 10.96,
+    "Roma": 12.51
+  },
+  {
+    "date": "1972-05",
+    "Reggio-Calabria": 17.45,
+    "Milano": 14.45,
+    "Roma": 15.77
+  },
+  {
+    "date": "1972-06",
+    "Reggio-Calabria": 22.53,
+    "Milano": 18.02,
+    "Roma": 20.28
+  },
+  {
+    "date": "1972-07",
+    "Reggio-Calabria": 23.96,
+    "Milano": 20.7,
+    "Roma": 22.49
+  },
+  {
+    "date": "1972-08",
+    "Reggio-Calabria": 24.21,
+    "Milano": 19.58,
+    "Roma": 21.47
+  },
+  {
+    "date": "1972-09",
+    "Reggio-Calabria": 21.47,
+    "Milano": 14.14,
+    "Roma": 18.0
+  },
+  {
+    "date": "1972-10",
+    "Reggio-Calabria": 16.91,
+    "Milano": 10.94,
+    "Roma": 14.4
+  },
+  {
+    "date": "1972-11",
+    "Reggio-Calabria": 15.33,
+    "Milano": 6.37,
+    "Roma": 12.14
+  },
+  {
+    "date": "1972-12",
+    "Reggio-Calabria": 12.98,
+    "Milano": 2.81,
+    "Roma": 8.93
+  },
+  {
+    "date": "1973-01",
+    "Reggio-Calabria": 11.24,
+    "Milano": 1.99,
+    "Roma": 7.21
+  },
+  {
+    "date": "1973-02",
+    "Reggio-Calabria": 10.35,
+    "Milano": 2.87,
+    "Roma": 6.98
+  },
+  {
+    "date": "1973-03",
+    "Reggio-Calabria": 10.69,
+    "Milano": 6.69,
+    "Roma": 8.24
+  },
+  {
+    "date": "1973-04",
+    "Reggio-Calabria": 13.0,
+    "Milano": 9.63,
+    "Roma": 10.83
+  },
+  {
+    "date": "1973-05",
+    "Reggio-Calabria": 19.38,
+    "Milano": 16.15,
+    "Roma": 18.03
+  },
+  {
+    "date": "1973-06",
+    "Reggio-Calabria": 22.6,
+    "Milano": 20.14,
+    "Roma": 21.76
+  },
+  {
+    "date": "1973-07",
+    "Reggio-Calabria": 25.44,
+    "Milano": 21.38,
+    "Roma": 24.43
+  },
+  {
+    "date": "1973-08",
+    "Reggio-Calabria": 25.06,
+    "Milano": 22.6,
+    "Roma": 24.34
+  },
+  {
+    "date": "1973-09",
+    "Reggio-Calabria": 23.44,
+    "Milano": 18.77,
+    "Roma": 21.54
+  },
+  {
+    "date": "1973-10",
+    "Reggio-Calabria": 19.47,
+    "Milano": 11.43,
+    "Roma": 16.45
+  },
+  {
+    "date": "1973-11",
+    "Reggio-Calabria": 14.5,
+    "Milano": 6.01,
+    "Roma": 11.28
+  },
+  {
+    "date": "1973-12",
+    "Reggio-Calabria": 12.97,
+    "Milano": 1.87,
+    "Roma": 7.48
+  },
+  {
+    "date": "1974-01",
+    "Reggio-Calabria": 11.74,
+    "Milano": 4.08,
+    "Roma": 8.26
+  },
+  {
+    "date": "1974-02",
+    "Reggio-Calabria": 11.48,
+    "Milano": 5.78,
+    "Roma": 9.07
+  },
+  {
+    "date": "1974-03",
+    "Reggio-Calabria": 12.81,
+    "Milano": 8.09,
+    "Roma": 10.62
+  },
+  {
+    "date": "1974-04",
+    "Reggio-Calabria": 13.76,
+    "Milano": 10.76,
+    "Roma": 11.78
+  },
+  {
+    "date": "1974-05",
+    "Reggio-Calabria": 17.52,
+    "Milano": 14.79,
+    "Roma": 16.04
+  },
+  {
+    "date": "1974-06",
+    "Reggio-Calabria": 21.76,
+    "Milano": 18.2,
+    "Roma": 20.36
+  },
+  {
+    "date": "1974-07",
+    "Reggio-Calabria": 24.19,
+    "Milano": 21.75,
+    "Roma": 23.16
+  },
+  {
+    "date": "1974-08",
+    "Reggio-Calabria": 24.84,
+    "Milano": 23.02,
+    "Roma": 24.39
+  },
+  {
+    "date": "1974-09",
+    "Reggio-Calabria": 23.11,
+    "Milano": 17.44,
+    "Roma": 20.27
+  },
+  {
+    "date": "1974-10",
+    "Reggio-Calabria": 17.22,
+    "Milano": 8.21,
+    "Roma": 12.56
+  },
+  {
+    "date": "1974-11",
+    "Reggio-Calabria": 14.43,
+    "Milano": 6.23,
+    "Roma": 10.56
+  },
+  {
+    "date": "1974-12",
+    "Reggio-Calabria": 11.78,
+    "Milano": 3.35,
+    "Roma": 7.09
+  },
+  {
+    "date": "1975-01",
+    "Reggio-Calabria": 10.78,
+    "Milano": 4.04,
+    "Roma": 7.57
+  },
+  {
+    "date": "1975-02",
+    "Reggio-Calabria": 10.53,
+    "Milano": 3.62,
+    "Roma": 7.33
+  },
+  {
+    "date": "1975-03",
+    "Reggio-Calabria": 12.62,
+    "Milano": 6.68,
+    "Roma": 9.92
+  },
+  {
+    "date": "1975-04",
+    "Reggio-Calabria": 13.98,
+    "Milano": 11.52,
+    "Roma": 12.62
+  },
+  {
+    "date": "1975-05",
+    "Reggio-Calabria": 18.06,
+    "Milano": 15.22,
+    "Roma": 16.49
+  },
+  {
+    "date": "1975-06",
+    "Reggio-Calabria": 20.65,
+    "Milano": 17.93,
+    "Roma": 19.47
+  },
+  {
+    "date": "1975-07",
+    "Reggio-Calabria": 24.22,
+    "Milano": 22.05,
+    "Roma": 24.14
+  },
+  {
+    "date": "1975-08",
+    "Reggio-Calabria": 24.45,
+    "Milano": 21.24,
+    "Roma": 23.22
+  },
+  {
+    "date": "1975-09",
+    "Reggio-Calabria": 23.62,
+    "Milano": 18.79,
+    "Roma": 21.42
+  },
+  {
+    "date": "1975-10",
+    "Reggio-Calabria": 18.7,
+    "Milano": 11.1,
+    "Roma": 15.21
+  },
+  {
+    "date": "1975-11",
+    "Reggio-Calabria": 14.48,
+    "Milano": 5.83,
+    "Roma": 10.69
+  },
+  {
+    "date": "1975-12",
+    "Reggio-Calabria": 12.5,
+    "Milano": 2.51,
+    "Roma": 8.47
+  },
+  {
+    "date": "1976-01",
+    "Reggio-Calabria": 10.76,
+    "Milano": 2.3,
+    "Roma": 6.77
+  },
+  {
+    "date": "1976-02",
+    "Reggio-Calabria": 10.73,
+    "Milano": 3.99,
+    "Roma": 8.7
+  },
+  {
+    "date": "1976-03",
+    "Reggio-Calabria": 11.55,
+    "Milano": 5.58,
+    "Roma": 9.31
+  },
+  {
+    "date": "1976-04",
+    "Reggio-Calabria": 13.65,
+    "Milano": 11.03,
+    "Roma": 11.74
+  },
+  {
+    "date": "1976-05",
+    "Reggio-Calabria": 17.72,
+    "Milano": 16.32,
+    "Roma": 16.76
+  },
+  {
+    "date": "1976-06",
+    "Reggio-Calabria": 21.54,
+    "Milano": 21.43,
+    "Roma": 20.73
+  },
+  {
+    "date": "1976-07",
+    "Reggio-Calabria": 23.73,
+    "Milano": 22.73,
+    "Roma": 22.97
+  },
+  {
+    "date": "1976-08",
+    "Reggio-Calabria": 23.47,
+    "Milano": 18.62,
+    "Roma": 21.26
+  },
+  {
+    "date": "1976-09",
+    "Reggio-Calabria": 21.45,
+    "Milano": 15.36,
+    "Roma": 18.04
+  },
+  {
+    "date": "1976-10",
+    "Reggio-Calabria": 19.2,
+    "Milano": 12.48,
+    "Roma": 16.14
+  },
+  {
+    "date": "1976-11",
+    "Reggio-Calabria": 14.25,
+    "Milano": 6.71,
+    "Roma": 10.71
+  },
+  {
+    "date": "1976-12",
+    "Reggio-Calabria": 12.57,
+    "Milano": 2.04,
+    "Roma": 9.03
+  },
+  {
+    "date": "1977-01",
+    "Reggio-Calabria": 12.0,
+    "Milano": -1.03,
+    "Roma": 8.51
+  },
+  {
+    "date": "1977-02",
+    "Reggio-Calabria": 12.98,
+    "Milano": 4.7,
+    "Roma": 10.22
+  },
+  {
+    "date": "1977-03",
+    "Reggio-Calabria": 13.53,
+    "Milano": 9.05,
+    "Roma": 11.53
+  },
+  {
+    "date": "1977-04",
+    "Reggio-Calabria": 14.43,
+    "Milano": 10.72,
+    "Roma": 12.7
+  },
+  {
+    "date": "1977-05",
+    "Reggio-Calabria": 18.83,
+    "Milano": 14.12,
+    "Roma": 17.36
+  },
+  {
+    "date": "1977-06",
+    "Reggio-Calabria": 21.49,
+    "Milano": 17.88,
+    "Roma": 19.79
+  },
+  {
+    "date": "1977-07",
+    "Reggio-Calabria": 24.98,
+    "Milano": 20.34,
+    "Roma": 23.48
+  },
+  {
+    "date": "1977-08",
+    "Reggio-Calabria": 24.63,
+    "Milano": 18.93,
+    "Roma": 21.76
+  },
+  {
+    "date": "1977-09",
+    "Reggio-Calabria": 21.78,
+    "Milano": 15.93,
+    "Roma": 18.62
+  },
+  {
+    "date": "1977-10",
+    "Reggio-Calabria": 18.78,
+    "Milano": 13.55,
+    "Roma": 16.22
+  },
+  {
+    "date": "1977-11",
+    "Reggio-Calabria": 16.18,
+    "Milano": 6.51,
+    "Roma": 11.72
+  },
+  {
+    "date": "1977-12",
+    "Reggio-Calabria": 11.96,
+    "Milano": 1.05,
+    "Roma": 7.46
+  },
+  {
+    "date": "1978-01",
+    "Reggio-Calabria": 10.61,
+    "Milano": 1.65,
+    "Roma": 7.04
+  },
+  {
+    "date": "1978-02",
+    "Reggio-Calabria": 11.8,
+    "Milano": 0.02,
+    "Roma": 8.36
+  },
+  {
+    "date": "1978-03",
+    "Reggio-Calabria": 12.39,
+    "Milano": 7.83,
+    "Roma": 10.35
+  },
+  {
+    "date": "1978-04",
+    "Reggio-Calabria": 13.91,
+    "Milano": 9.83,
+    "Roma": 11.64
+  },
+  {
+    "date": "1978-05",
+    "Reggio-Calabria": 17.46,
+    "Milano": 13.81,
+    "Roma": 15.45
+  },
+  {
+    "date": "1978-06",
+    "Reggio-Calabria": 22.25,
+    "Milano": 17.9,
+    "Roma": 19.99
+  },
+  {
+    "date": "1978-07",
+    "Reggio-Calabria": 23.9,
+    "Milano": 20.16,
+    "Roma": 22.14
+  },
+  {
+    "date": "1978-08",
+    "Reggio-Calabria": 24.41,
+    "Milano": 19.81,
+    "Roma": 22.91
+  },
+  {
+    "date": "1978-09",
+    "Reggio-Calabria": 21.63,
+    "Milano": 17.96,
+    "Roma": 19.64
+  },
+  {
+    "date": "1978-10",
+    "Reggio-Calabria": 18.08,
+    "Milano": 11.95,
+    "Roma": 15.02
+  },
+  {
+    "date": "1978-11",
+    "Reggio-Calabria": 13.59,
+    "Milano": 4.72,
+    "Roma": 9.23
+  },
+  {
+    "date": "1978-12",
+    "Reggio-Calabria": 13.71,
+    "Milano": 1.28,
+    "Roma": 10.13
+  },
+  {
+    "date": "1979-01",
+    "Reggio-Calabria": 10.9,
+    "Milano": -2.11,
+    "Roma": 6.67
+  },
+  {
+    "date": "1979-02",
+    "Reggio-Calabria": 12.28,
+    "Milano": 3.73,
+    "Roma": 9.24
+  },
+  {
+    "date": "1979-03",
+    "Reggio-Calabria": 13.35,
+    "Milano": 7.29,
+    "Roma": 10.8
+  },
+  {
+    "date": "1979-04",
+    "Reggio-Calabria": 13.76,
+    "Milano": 9.51,
+    "Roma": 11.37
+  },
+  {
+    "date": "1979-05",
+    "Reggio-Calabria": 18.27,
+    "Milano": 15.56,
+    "Roma": 17.06
+  },
+  {
+    "date": "1979-06",
+    "Reggio-Calabria": 23.24,
+    "Milano": 20.82,
+    "Roma": 21.68
+  },
+  {
+    "date": "1979-07",
+    "Reggio-Calabria": 25.21,
+    "Milano": 21.49,
+    "Roma": 23.39
+  },
+  {
+    "date": "1979-08",
+    "Reggio-Calabria": 24.74,
+    "Milano": 20.0,
+    "Roma": 22.95
+  },
+  {
+    "date": "1979-09",
+    "Reggio-Calabria": 21.8,
+    "Milano": 17.07,
+    "Roma": 19.48
+  },
+  {
+    "date": "1979-10",
+    "Reggio-Calabria": 19.66,
+    "Milano": 12.36,
+    "Roma": 16.84
+  },
+  {
+    "date": "1979-11",
+    "Reggio-Calabria": 14.24,
+    "Milano": 5.62,
+    "Roma": 10.25
+  },
+  {
+    "date": "1979-12",
+    "Reggio-Calabria": 12.74,
+    "Milano": 3.3,
+    "Roma": 8.87
+  },
+  {
+    "date": "1980-01",
+    "Reggio-Calabria": 10.55,
+    "Milano": 1.18,
+    "Roma": 6.76
+  },
+  {
+    "date": "1980-02",
+    "Reggio-Calabria": 11.07,
+    "Milano": 4.15,
+    "Roma": 7.86
+  },
+  {
+    "date": "1980-03",
+    "Reggio-Calabria": 12.26,
+    "Milano": 7.05,
+    "Roma": 9.94
+  },
+  {
+    "date": "1980-04",
+    "Reggio-Calabria": 12.85,
+    "Milano": 10.14,
+    "Roma": 10.79
+  },
+  {
+    "date": "1980-05",
+    "Reggio-Calabria": 16.41,
+    "Milano": 13.72,
+    "Roma": 14.43
+  },
+  {
+    "date": "1980-06",
+    "Reggio-Calabria": 20.8,
+    "Milano": 17.85,
+    "Roma": 19.24
+  },
+  {
+    "date": "1980-07",
+    "Reggio-Calabria": 23.54,
+    "Milano": 20.01,
+    "Roma": 21.74
+  },
+  {
+    "date": "1980-08",
+    "Reggio-Calabria": 25.13,
+    "Milano": 22.55,
+    "Roma": 23.78
+  },
+  {
+    "date": "1980-09",
+    "Reggio-Calabria": 22.59,
+    "Milano": 19.65,
+    "Roma": 20.54
+  },
+  {
+    "date": "1980-10",
+    "Reggio-Calabria": 18.84,
+    "Milano": 12.25,
+    "Roma": 15.73
+  },
+  {
+    "date": "1980-11",
+    "Reggio-Calabria": 15.82,
+    "Milano": 5.58,
+    "Roma": 12.17
+  },
+  {
+    "date": "1980-12",
+    "Reggio-Calabria": 10.71,
+    "Milano": 1.3,
+    "Roma": 6.01
+  },
+  {
+    "date": "1981-01",
+    "Reggio-Calabria": 8.79,
+    "Milano": 0.45,
+    "Roma": 4.19
+  },
+  {
+    "date": "1981-02",
+    "Reggio-Calabria": 9.88,
+    "Milano": 2.26,
+    "Roma": 6.29
+  },
+  {
+    "date": "1981-03",
+    "Reggio-Calabria": 12.91,
+    "Milano": 8.76,
+    "Roma": 10.87
+  },
+  {
+    "date": "1981-04",
+    "Reggio-Calabria": 15.3,
+    "Milano": 12.21,
+    "Roma": 13.62
+  },
+  {
+    "date": "1981-05",
+    "Reggio-Calabria": 17.61,
+    "Milano": 14.82,
+    "Roma": 15.94
+  },
+  {
+    "date": "1981-06",
+    "Reggio-Calabria": 22.8,
+    "Milano": 19.78,
+    "Roma": 21.17
+  },
+  {
+    "date": "1981-07",
+    "Reggio-Calabria": 23.99,
+    "Milano": 20.2,
+    "Roma": 22.25
+  },
+  {
+    "date": "1981-08",
+    "Reggio-Calabria": 24.92,
+    "Milano": 21.06,
+    "Roma": 23.72
+  },
+  {
+    "date": "1981-09",
+    "Reggio-Calabria": 23.0,
+    "Milano": 18.09,
+    "Roma": 20.57
+  },
+  {
+    "date": "1981-10",
+    "Reggio-Calabria": 20.44,
+    "Milano": 12.24,
+    "Roma": 16.67
+  },
+  {
+    "date": "1981-11",
+    "Reggio-Calabria": 13.12,
+    "Milano": 5.45,
+    "Roma": 8.79
+  },
+  {
+    "date": "1981-12",
+    "Reggio-Calabria": 12.85,
+    "Milano": 0.58,
+    "Roma": 9.07
+  },
+  {
+    "date": "1982-01",
+    "Reggio-Calabria": 12.28,
+    "Milano": 0.9,
+    "Roma": 8.53
+  },
+  {
+    "date": "1982-02",
+    "Reggio-Calabria": 10.45,
+    "Milano": 2.62,
+    "Roma": 7.3
+  },
+  {
+    "date": "1982-03",
+    "Reggio-Calabria": 11.69,
+    "Milano": 6.27,
+    "Roma": 8.77
+  },
+  {
+    "date": "1982-04",
+    "Reggio-Calabria": 14.38,
+    "Milano": 10.91,
+    "Roma": 12.34
+  },
+  {
+    "date": "1982-05",
+    "Reggio-Calabria": 18.11,
+    "Milano": 16.02,
+    "Roma": 17.13
+  },
+  {
+    "date": "1982-06",
+    "Reggio-Calabria": 24.61,
+    "Milano": 21.41,
+    "Roma": 22.59
+  },
+  {
+    "date": "1982-07",
+    "Reggio-Calabria": 26.52,
+    "Milano": 23.91,
+    "Roma": 25.25
+  },
+  {
+    "date": "1982-08",
+    "Reggio-Calabria": 25.58,
+    "Milano": 20.58,
+    "Roma": 23.9
+  },
+  {
+    "date": "1982-09",
+    "Reggio-Calabria": 24.21,
+    "Milano": 19.31,
+    "Roma": 21.97
+  },
+  {
+    "date": "1982-10",
+    "Reggio-Calabria": 19.78,
+    "Milano": 11.67,
+    "Roma": 16.26
+  },
+  {
+    "date": "1982-11",
+    "Reggio-Calabria": 15.41,
+    "Milano": 7.69,
+    "Roma": 12.29
+  },
+  {
+    "date": "1982-12",
+    "Reggio-Calabria": 12.04,
+    "Milano": 3.34,
+    "Roma": 9.23
+  },
+  {
+    "date": "1983-01",
+    "Reggio-Calabria": 11.34,
+    "Milano": 2.76,
+    "Roma": 7.01
+  },
+  {
+    "date": "1983-02",
+    "Reggio-Calabria": 10.11,
+    "Milano": 1.17,
+    "Roma": 6.07
+  },
+  {
+    "date": "1983-03",
+    "Reggio-Calabria": 12.1,
+    "Milano": 7.77,
+    "Roma": 10.07
+  },
+  {
+    "date": "1983-04",
+    "Reggio-Calabria": 15.27,
+    "Milano": 11.46,
+    "Roma": 13.19
+  },
+  {
+    "date": "1983-05",
+    "Reggio-Calabria": 18.74,
+    "Milano": 14.56,
+    "Roma": 17.1
+  },
+  {
+    "date": "1983-06",
+    "Reggio-Calabria": 21.96,
+    "Milano": 19.53,
+    "Roma": 21.08
+  },
+  {
+    "date": "1983-07",
+    "Reggio-Calabria": 25.96,
+    "Milano": 25.64,
+    "Roma": 25.96
+  },
+  {
+    "date": "1983-08",
+    "Reggio-Calabria": 25.1,
+    "Milano": 22.19,
+    "Roma": 23.2
+  },
+  {
+    "date": "1983-09",
+    "Reggio-Calabria": 22.66,
+    "Milano": 18.3,
+    "Roma": 20.66
+  },
+  {
+    "date": "1983-10",
+    "Reggio-Calabria": 18.51,
+    "Milano": 13.25,
+    "Roma": 16.11
+  },
+  {
+    "date": "1983-11",
+    "Reggio-Calabria": 15.39,
+    "Milano": 5.84,
+    "Roma": 11.85
+  },
+  {
+    "date": "1983-12",
+    "Reggio-Calabria": 11.83,
+    "Milano": 1.73,
+    "Roma": 7.86
+  },
+  {
+    "date": "1984-01",
+    "Reggio-Calabria": 11.21,
+    "Milano": 1.18,
+    "Roma": 7.41
+  },
+  {
+    "date": "1984-02",
+    "Reggio-Calabria": 10.54,
+    "Milano": 2.3,
+    "Roma": 6.69
+  },
+  {
+    "date": "1984-03",
+    "Reggio-Calabria": 11.4,
+    "Milano": 5.87,
+    "Roma": 8.74
+  },
+  {
+    "date": "1984-04",
+    "Reggio-Calabria": 13.56,
+    "Milano": 10.27,
+    "Roma": 12.38
+  },
+  {
+    "date": "1984-05",
+    "Reggio-Calabria": 17.75,
+    "Milano": 12.29,
+    "Roma": 15.41
+  },
+  {
+    "date": "1984-06",
+    "Reggio-Calabria": 21.1,
+    "Milano": 18.18,
+    "Roma": 19.22
+  },
+  {
+    "date": "1984-07",
+    "Reggio-Calabria": 24.46,
+    "Milano": 22.97,
+    "Roma": 23.46
+  },
+  {
+    "date": "1984-08",
+    "Reggio-Calabria": 24.49,
+    "Milano": 20.79,
+    "Roma": 22.19
+  },
+  {
+    "date": "1984-09",
+    "Reggio-Calabria": 22.1,
+    "Milano": 16.13,
+    "Roma": 18.96
+  },
+  {
+    "date": "1984-10",
+    "Reggio-Calabria": 19.61,
+    "Milano": 12.45,
+    "Roma": 16.17
+  },
+  {
+    "date": "1984-11",
+    "Reggio-Calabria": 16.4,
+    "Milano": 7.06,
+    "Roma": 13.02
+  },
+  {
+    "date": "1984-12",
+    "Reggio-Calabria": 13.05,
+    "Milano": 2.93,
+    "Roma": 8.5
+  },
+  {
+    "date": "1985-01",
+    "Reggio-Calabria": 10.48,
+    "Milano": -2.67,
+    "Roma": 4.43
+  },
+  {
+    "date": "1985-02",
+    "Reggio-Calabria": 11.59,
+    "Milano": 1.22,
+    "Roma": 7.98
+  },
+  {
+    "date": "1985-03",
+    "Reggio-Calabria": 12.12,
+    "Milano": 6.25,
+    "Roma": 9.38
+  },
+  {
+    "date": "1985-04",
+    "Reggio-Calabria": 15.21,
+    "Milano": 11.31,
+    "Roma": 13.25
+  },
+  {
+    "date": "1985-05",
+    "Reggio-Calabria": 18.64,
+    "Milano": 14.99,
+    "Roma": 17.23
+  },
+  {
+    "date": "1985-06",
+    "Reggio-Calabria": 22.83,
+    "Milano": 18.43,
+    "Roma": 21.14
+  },
+  {
+    "date": "1985-07",
+    "Reggio-Calabria": 25.76,
+    "Milano": 23.37,
+    "Roma": 25.47
+  },
+  {
+    "date": "1985-08",
+    "Reggio-Calabria": 25.44,
+    "Milano": 22.38,
+    "Roma": 24.41
+  },
+  {
+    "date": "1985-09",
+    "Reggio-Calabria": 22.92,
+    "Milano": 20.03,
+    "Roma": 22.56
+  },
+  {
+    "date": "1985-10",
+    "Reggio-Calabria": 18.89,
+    "Milano": 14.0,
+    "Roma": 17.0
+  },
+  {
+    "date": "1985-11",
+    "Reggio-Calabria": 16.31,
+    "Milano": 5.36,
+    "Roma": 11.83
+  },
+  {
+    "date": "1985-12",
+    "Reggio-Calabria": 13.36,
+    "Milano": 3.96,
+    "Roma": 9.32
+  },
+  {
+    "date": "1986-01",
+    "Reggio-Calabria": 11.1,
+    "Milano": 0.77,
+    "Roma": 7.38
+  },
+  {
+    "date": "1986-02",
+    "Reggio-Calabria": 11.06,
+    "Milano": 0.5,
+    "Roma": 6.64
+  },
+  {
+    "date": "1986-03",
+    "Reggio-Calabria": 12.79,
+    "Milano": 6.58,
+    "Roma": 10.48
+  },
+  {
+    "date": "1986-04",
+    "Reggio-Calabria": 14.95,
+    "Milano": 10.55,
+    "Roma": 12.8
+  },
+  {
+    "date": "1986-05",
+    "Reggio-Calabria": 19.77,
+    "Milano": 17.68,
+    "Roma": 19.21
+  },
+  {
+    "date": "1986-06",
+    "Reggio-Calabria": 21.66,
+    "Milano": 19.29,
+    "Roma": 20.0
+  },
+  {
+    "date": "1986-07",
+    "Reggio-Calabria": 24.84,
+    "Milano": 22.06,
+    "Roma": 23.28
+  },
+  {
+    "date": "1986-08",
+    "Reggio-Calabria": 26.45,
+    "Milano": 22.05,
+    "Roma": 25.05
+  },
+  {
+    "date": "1986-09",
+    "Reggio-Calabria": 23.42,
+    "Milano": 17.9,
+    "Roma": 20.79
+  },
+  {
+    "date": "1986-10",
+    "Reggio-Calabria": 19.92,
+    "Milano": 13.75,
+    "Roma": 17.48
+  },
+  {
+    "date": "1986-11",
+    "Reggio-Calabria": 15.35,
+    "Milano": 7.37,
+    "Roma": 11.98
+  },
+  {
+    "date": "1986-12",
+    "Reggio-Calabria": 11.57,
+    "Milano": 1.77,
+    "Roma": 6.77
+  },
+  {
+    "date": "1987-01",
+    "Reggio-Calabria": 11.04,
+    "Milano": -1.32,
+    "Roma": 7.08
+  },
+  {
+    "date": "1987-02",
+    "Reggio-Calabria": 11.29,
+    "Milano": 3.0,
+    "Roma": 8.04
+  },
+  {
+    "date": "1987-03",
+    "Reggio-Calabria": 9.75,
+    "Milano": 4.35,
+    "Roma": 6.92
+  },
+  {
+    "date": "1987-04",
+    "Reggio-Calabria": 14.41,
+    "Milano": 11.58,
+    "Roma": 12.97
+  },
+  {
+    "date": "1987-05",
+    "Reggio-Calabria": 16.66,
+    "Milano": 14.48,
+    "Roma": 15.36
+  },
+  {
+    "date": "1987-06",
+    "Reggio-Calabria": 21.89,
+    "Milano": 18.63,
+    "Roma": 20.45
+  },
+  {
+    "date": "1987-07",
+    "Reggio-Calabria": 26.42,
+    "Milano": 23.09,
+    "Roma": 25.23
+  },
+  {
+    "date": "1987-08",
+    "Reggio-Calabria": 26.51,
+    "Milano": 22.01,
+    "Roma": 24.61
+  },
+  {
+    "date": "1987-09",
+    "Reggio-Calabria": 25.2,
+    "Milano": 20.53,
+    "Roma": 23.7
+  },
+  {
+    "date": "1987-10",
+    "Reggio-Calabria": 21.03,
+    "Milano": 13.21,
+    "Roma": 18.27
+  },
+  {
+    "date": "1987-11",
+    "Reggio-Calabria": 15.79,
+    "Milano": 7.3,
+    "Roma": 12.1
+  },
+  {
+    "date": "1987-12",
+    "Reggio-Calabria": 13.77,
+    "Milano": 3.88,
+    "Roma": 9.47
+  },
+  {
+    "date": "1988-01",
+    "Reggio-Calabria": 12.81,
+    "Milano": 4.22,
+    "Roma": 9.36
+  },
+  {
+    "date": "1988-02",
+    "Reggio-Calabria": 11.29,
+    "Milano": 4.01,
+    "Roma": 8.27
+  },
+  {
+    "date": "1988-03",
+    "Reggio-Calabria": 12.24,
+    "Milano": 7.32,
+    "Roma": 9.89
+  },
+  {
+    "date": "1988-04",
+    "Reggio-Calabria": 15.31,
+    "Milano": 11.85,
+    "Roma": 13.35
+  },
+  {
+    "date": "1988-05",
+    "Reggio-Calabria": 19.55,
+    "Milano": 16.28,
+    "Roma": 18.15
+  },
+  {
+    "date": "1988-06",
+    "Reggio-Calabria": 22.78,
+    "Milano": 18.27,
+    "Roma": 20.57
+  },
+  {
+    "date": "1988-07",
+    "Reggio-Calabria": 26.84,
+    "Milano": 22.46,
+    "Roma": 26.09
+  },
+  {
+    "date": "1988-08",
+    "Reggio-Calabria": 26.73,
+    "Milano": 22.44,
+    "Roma": 25.18
+  },
+  {
+    "date": "1988-09",
+    "Reggio-Calabria": 22.68,
+    "Milano": 17.85,
+    "Roma": 20.39
+  },
+  {
+    "date": "1988-10",
+    "Reggio-Calabria": 20.07,
+    "Milano": 14.5,
+    "Roma": 18.17
+  },
+  {
+    "date": "1988-11",
+    "Reggio-Calabria": 14.11,
+    "Milano": 4.31,
+    "Roma": 9.93
+  },
+  {
+    "date": "1988-12",
+    "Reggio-Calabria": 11.59,
+    "Milano": 2.88,
+    "Roma": 6.89
+  },
+  {
+    "date": "1989-01",
+    "Reggio-Calabria": 10.7,
+    "Milano": 1.92,
+    "Roma": 6.17
+  },
+  {
+    "date": "1989-02",
+    "Reggio-Calabria": 11.72,
+    "Milano": 5.16,
+    "Roma": 8.56
+  },
+  {
+    "date": "1989-03",
+    "Reggio-Calabria": 13.69,
+    "Milano": 9.59,
+    "Roma": 12.16
+  },
+  {
+    "date": "1989-04",
+    "Reggio-Calabria": 15.21,
+    "Milano": 10.86,
+    "Roma": 13.18
+  },
+  {
+    "date": "1989-05",
+    "Reggio-Calabria": 17.5,
+    "Milano": 16.81,
+    "Roma": 16.64
+  },
+  {
+    "date": "1989-06",
+    "Reggio-Calabria": 21.56,
+    "Milano": 19.15,
+    "Roma": 20.02
+  },
+  {
+    "date": "1989-07",
+    "Reggio-Calabria": 25.06,
+    "Milano": 22.54,
+    "Roma": 24.08
+  },
+  {
+    "date": "1989-08",
+    "Reggio-Calabria": 25.75,
+    "Milano": 22.7,
+    "Roma": 24.8
+  },
+  {
+    "date": "1989-09",
+    "Reggio-Calabria": 22.96,
+    "Milano": 17.8,
+    "Roma": 20.26
+  },
+  {
+    "date": "1989-10",
+    "Reggio-Calabria": 17.63,
+    "Milano": 12.29,
+    "Roma": 14.95
+  },
+  {
+    "date": "1989-11",
+    "Reggio-Calabria": 15.3,
+    "Milano": 5.77,
+    "Roma": 11.15
+  },
+  {
+    "date": "1989-12",
+    "Reggio-Calabria": 13.52,
+    "Milano": 2.32,
+    "Roma": 9.31
+  },
+  {
+    "date": "1990-01",
+    "Reggio-Calabria": 11.44,
+    "Milano": 1.22,
+    "Roma": 6.8
+  },
+  {
+    "date": "1990-02",
+    "Reggio-Calabria": 12.99,
+    "Milano": 6.15,
+    "Roma": 10.08
+  },
+  {
+    "date": "1990-03",
+    "Reggio-Calabria": 13.21,
+    "Milano": 9.82,
+    "Roma": 11.2
+  },
+  {
+    "date": "1990-04",
+    "Reggio-Calabria": 14.9,
+    "Milano": 10.66,
+    "Roma": 12.54
+  },
+  {
+    "date": "1990-05",
+    "Reggio-Calabria": 18.8,
+    "Milano": 17.22,
+    "Roma": 17.84
+  },
+  {
+    "date": "1990-06",
+    "Reggio-Calabria": 22.63,
+    "Milano": 19.16,
+    "Roma": 21.26
+  },
+  {
+    "date": "1990-07",
+    "Reggio-Calabria": 25.3,
+    "Milano": 22.47,
+    "Roma": 24.72
+  },
+  {
+    "date": "1990-08",
+    "Reggio-Calabria": 25.14,
+    "Milano": 22.42,
+    "Roma": 24.04
+  },
+  {
+    "date": "1990-09",
+    "Reggio-Calabria": 23.62,
+    "Milano": 18.2,
+    "Roma": 20.79
+  },
+  {
+    "date": "1990-10",
+    "Reggio-Calabria": 21.43,
+    "Milano": 13.94,
+    "Roma": 18.65
+  },
+  {
+    "date": "1990-11",
+    "Reggio-Calabria": 15.98,
+    "Milano": 6.03,
+    "Roma": 11.84
+  },
+  {
+    "date": "1990-12",
+    "Reggio-Calabria": 11.57,
+    "Milano": 0.48,
+    "Roma": 6.51
+  },
+  {
+    "date": "1991-01",
+    "Reggio-Calabria": 10.95,
+    "Milano": 1.8,
+    "Roma": 7.06
+  },
+  {
+    "date": "1991-02",
+    "Reggio-Calabria": 10.83,
+    "Milano": 1.38,
+    "Roma": 7.44
+  },
+  {
+    "date": "1991-03",
+    "Reggio-Calabria": 14.21,
+    "Milano": 10.11,
+    "Roma": 12.34
+  },
+  {
+    "date": "1991-04",
+    "Reggio-Calabria": 13.82,
+    "Milano": 10.28,
+    "Roma": 11.51
+  },
+  {
+    "date": "1991-05",
+    "Reggio-Calabria": 15.73,
+    "Milano": 13.52,
+    "Roma": 14.12
+  },
+  {
+    "date": "1991-06",
+    "Reggio-Calabria": 21.44,
+    "Milano": 19.58,
+    "Roma": 20.51
+  },
+  {
+    "date": "1991-07",
+    "Reggio-Calabria": 24.86,
+    "Milano": 25.03,
+    "Roma": 25.29
+  },
+  {
+    "date": "1991-08",
+    "Reggio-Calabria": 25.39,
+    "Milano": 25.2,
+    "Roma": 25.42
+  },
+  {
+    "date": "1991-09",
+    "Reggio-Calabria": 23.73,
+    "Milano": 20.43,
+    "Roma": 21.89
+  },
+  {
+    "date": "1991-10",
+    "Reggio-Calabria": 20.02,
+    "Milano": 11.57,
+    "Roma": 15.72
+  },
+  {
+    "date": "1991-11",
+    "Reggio-Calabria": 15.38,
+    "Milano": 5.92,
+    "Roma": 11.46
+  },
+  {
+    "date": "1991-12",
+    "Reggio-Calabria": 9.96,
+    "Milano": 0.54,
+    "Roma": 4.89
+  },
+  {
+    "date": "1992-01",
+    "Reggio-Calabria": 10.6,
+    "Milano": 1.66,
+    "Roma": 6.78
+  },
+  {
+    "date": "1992-02",
+    "Reggio-Calabria": 10.45,
+    "Milano": 4.28,
+    "Roma": 7.66
+  },
+  {
+    "date": "1992-03",
+    "Reggio-Calabria": 12.32,
+    "Milano": 8.13,
+    "Roma": 10.17
+  },
+  {
+    "date": "1992-04",
+    "Reggio-Calabria": 14.95,
+    "Milano": 11.33,
+    "Roma": 12.94
+  },
+  {
+    "date": "1992-05",
+    "Reggio-Calabria": 18.63,
+    "Milano": 17.52,
+    "Roma": 18.4
+  },
+  {
+    "date": "1992-06",
+    "Reggio-Calabria": 21.24,
+    "Milano": 18.19,
+    "Roma": 19.9
+  },
+  {
+    "date": "1992-07",
+    "Reggio-Calabria": 23.76,
+    "Milano": 21.92,
+    "Roma": 23.26
+  },
+  {
+    "date": "1992-08",
+    "Reggio-Calabria": 26.29,
+    "Milano": 24.03,
+    "Roma": 26.13
+  },
+  {
+    "date": "1992-09",
+    "Reggio-Calabria": 23.22,
+    "Milano": 18.14,
+    "Roma": 21.48
+  },
+  {
+    "date": "1992-10",
+    "Reggio-Calabria": 20.76,
+    "Milano": 11.16,
+    "Roma": 17.03
+  },
+  {
+    "date": "1992-11",
+    "Reggio-Calabria": 16.72,
+    "Milano": 7.87,
+    "Roma": 13.26
+  },
+  {
+    "date": "1992-12",
+    "Reggio-Calabria": 12.62,
+    "Milano": 3.38,
+    "Roma": 8.9
+  },
+  {
+    "date": "1993-01",
+    "Reggio-Calabria": 10.63,
+    "Milano": 3.22,
+    "Roma": 6.61
+  },
+  {
+    "date": "1993-02",
+    "Reggio-Calabria": 9.49,
+    "Milano": 3.23,
+    "Roma": 6.34
+  },
+  {
+    "date": "1993-03",
+    "Reggio-Calabria": 11.43,
+    "Milano": 7.13,
+    "Roma": 8.54
+  },
+  {
+    "date": "1993-04",
+    "Reggio-Calabria": 14.69,
+    "Milano": 11.55,
+    "Roma": 12.91
+  },
+  {
+    "date": "1993-05",
+    "Reggio-Calabria": 19.18,
+    "Milano": 17.1,
+    "Roma": 18.32
+  },
+  {
+    "date": "1993-06",
+    "Reggio-Calabria": 23.11,
+    "Milano": 20.82,
+    "Roma": 22.47
+  },
+  {
+    "date": "1993-07",
+    "Reggio-Calabria": 24.98,
+    "Milano": 20.92,
+    "Roma": 23.73
+  },
+  {
+    "date": "1993-08",
+    "Reggio-Calabria": 26.69,
+    "Milano": 23.8,
+    "Roma": 25.76
+  },
+  {
+    "date": "1993-09",
+    "Reggio-Calabria": 23.59,
+    "Milano": 17.0,
+    "Roma": 20.4
+  },
+  {
+    "date": "1993-10",
+    "Reggio-Calabria": 20.45,
+    "Milano": 12.33,
+    "Roma": 17.17
+  },
+  {
+    "date": "1993-11",
+    "Reggio-Calabria": 15.76,
+    "Milano": 5.86,
+    "Roma": 10.84
+  },
+  {
+    "date": "1993-12",
+    "Reggio-Calabria": 13.34,
+    "Milano": 2.75,
+    "Roma": 9.62
+  },
+  {
+    "date": "1994-01",
+    "Reggio-Calabria": 12.12,
+    "Milano": 3.71,
+    "Roma": 8.73
+  },
+  {
+    "date": "1994-02",
+    "Reggio-Calabria": 11.76,
+    "Milano": 3.47,
+    "Roma": 8.34
+  },
+  {
+    "date": "1994-03",
+    "Reggio-Calabria": 13.55,
+    "Milano": 10.66,
+    "Roma": 12.14
+  },
+  {
+    "date": "1994-04",
+    "Reggio-Calabria": 14.23,
+    "Milano": 11.0,
+    "Roma": 12.24
+  },
+  {
+    "date": "1994-05",
+    "Reggio-Calabria": 19.89,
+    "Milano": 16.31,
+    "Roma": 17.85
+  },
+  {
+    "date": "1994-06",
+    "Reggio-Calabria": 22.54,
+    "Milano": 20.23,
+    "Roma": 21.06
+  },
+  {
+    "date": "1994-07",
+    "Reggio-Calabria": 25.67,
+    "Milano": 24.97,
+    "Roma": 26.0
+  },
+  {
+    "date": "1994-08",
+    "Reggio-Calabria": 27.88,
+    "Milano": 24.88,
+    "Roma": 26.78
+  },
+  {
+    "date": "1994-09",
+    "Reggio-Calabria": 24.36,
+    "Milano": 17.49,
+    "Roma": 21.54
+  },
+  {
+    "date": "1994-10",
+    "Reggio-Calabria": 20.09,
+    "Milano": 11.74,
+    "Roma": 16.54
+  },
+  {
+    "date": "1994-11",
+    "Reggio-Calabria": 16.25,
+    "Milano": 9.18,
+    "Roma": 12.78
+  },
+  {
+    "date": "1994-12",
+    "Reggio-Calabria": 12.75,
+    "Milano": 4.27,
+    "Roma": 9.25
+  },
+  {
+    "date": "1995-01",
+    "Reggio-Calabria": 10.65,
+    "Milano": 1.63,
+    "Roma": 6.55
+  },
+  {
+    "date": "1995-02",
+    "Reggio-Calabria": 12.82,
+    "Milano": 5.41,
+    "Roma": 9.33
+  },
+  {
+    "date": "1995-03",
+    "Reggio-Calabria": 11.91,
+    "Milano": 6.44,
+    "Roma": 9.28
+  },
+  {
+    "date": "1995-04",
+    "Reggio-Calabria": 13.7,
+    "Milano": 12.2,
+    "Roma": 12.1
+  },
+  {
+    "date": "1995-05",
+    "Reggio-Calabria": 18.41,
+    "Milano": 15.75,
+    "Roma": 16.48
+  },
+  {
+    "date": "1995-06",
+    "Reggio-Calabria": 22.41,
+    "Milano": 18.13,
+    "Roma": 19.92
+  },
+  {
+    "date": "1995-07",
+    "Reggio-Calabria": 25.68,
+    "Milano": 24.06,
+    "Roma": 25.74
+  },
+  {
+    "date": "1995-08",
+    "Reggio-Calabria": 25.39,
+    "Milano": 21.69,
+    "Roma": 23.51
+  },
+  {
+    "date": "1995-09",
+    "Reggio-Calabria": 22.24,
+    "Milano": 15.96,
+    "Roma": 18.82
+  },
+  {
+    "date": "1995-10",
+    "Reggio-Calabria": 18.99,
+    "Milano": 13.92,
+    "Roma": 16.92
+  },
+  {
+    "date": "1995-11",
+    "Reggio-Calabria": 14.42,
+    "Milano": 6.66,
+    "Roma": 10.63
+  },
+  {
+    "date": "1995-12",
+    "Reggio-Calabria": 13.82,
+    "Milano": 2.55,
+    "Roma": 10.09
+  },
+  {
+    "date": "1996-01",
+    "Reggio-Calabria": 12.34,
+    "Milano": 3.3,
+    "Roma": 8.99
+  },
+  {
+    "date": "1996-02",
+    "Reggio-Calabria": 10.72,
+    "Milano": 2.38,
+    "Roma": 6.9
+  },
+  {
+    "date": "1996-03",
+    "Reggio-Calabria": 11.88,
+    "Milano": 6.27,
+    "Roma": 9.06
+  },
+  {
+    "date": "1996-04",
+    "Reggio-Calabria": 14.38,
+    "Milano": 12.34,
+    "Roma": 13.1
+  },
+  {
+    "date": "1996-05",
+    "Reggio-Calabria": 18.21,
+    "Milano": 15.87,
+    "Roma": 16.72
+  },
+  {
+    "date": "1996-06",
+    "Reggio-Calabria": 22.25,
+    "Milano": 21.84,
+    "Roma": 21.69
+  },
+  {
+    "date": "1996-07",
+    "Reggio-Calabria": 24.68,
+    "Milano": 21.41,
+    "Roma": 23.51
+  },
+  {
+    "date": "1996-08",
+    "Reggio-Calabria": 25.62,
+    "Milano": 20.78,
+    "Roma": 23.87
+  },
+  {
+    "date": "1996-09",
+    "Reggio-Calabria": 21.21,
+    "Milano": 15.07,
+    "Roma": 18.11
+  },
+  {
+    "date": "1996-10",
+    "Reggio-Calabria": 17.48,
+    "Milano": 12.47,
+    "Roma": 15.21
+  },
+  {
+    "date": "1996-11",
+    "Reggio-Calabria": 15.6,
+    "Milano": 7.66,
+    "Roma": 12.6
+  },
+  {
+    "date": "1996-12",
+    "Reggio-Calabria": 13.07,
+    "Milano": 3.5,
+    "Roma": 8.39
+  },
+  {
+    "date": "1997-01",
+    "Reggio-Calabria": 12.25,
+    "Milano": 2.21,
+    "Roma": 8.99
+  },
+  {
+    "date": "1997-02",
+    "Reggio-Calabria": 11.85,
+    "Milano": 5.07,
+    "Roma": 8.93
+  },
+  {
+    "date": "1997-03",
+    "Reggio-Calabria": 12.37,
+    "Milano": 10.65,
+    "Roma": 11.07
+  },
+  {
+    "date": "1997-04",
+    "Reggio-Calabria": 12.65,
+    "Milano": 12.43,
+    "Roma": 11.55
+  },
+  {
+    "date": "1997-05",
+    "Reggio-Calabria": 19.55,
+    "Milano": 18.05,
+    "Roma": 18.05
+  },
+  {
+    "date": "1997-06",
+    "Reggio-Calabria": 23.81,
+    "Milano": 19.31,
+    "Roma": 21.96
+  },
+  {
+    "date": "1997-07",
+    "Reggio-Calabria": 24.88,
+    "Milano": 21.37,
+    "Roma": 23.88
+  },
+  {
+    "date": "1997-08",
+    "Reggio-Calabria": 25.11,
+    "Milano": 22.55,
+    "Roma": 24.08
+  },
+  {
+    "date": "1997-09",
+    "Reggio-Calabria": 22.86,
+    "Milano": 19.52,
+    "Roma": 21.96
+  },
+  {
+    "date": "1997-10",
+    "Reggio-Calabria": 19.21,
+    "Milano": 13.53,
+    "Roma": 16.76
+  },
+  {
+    "date": "1997-11",
+    "Reggio-Calabria": 15.95,
+    "Milano": 7.27,
+    "Roma": 12.34
+  },
+  {
+    "date": "1997-12",
+    "Reggio-Calabria": 12.74,
+    "Milano": 3.5,
+    "Roma": 9.12
+  },
+  {
+    "date": "1998-01",
+    "Reggio-Calabria": 11.48,
+    "Milano": 2.85,
+    "Roma": 8.14
+  },
+  {
+    "date": "1998-02",
+    "Reggio-Calabria": 11.71,
+    "Milano": 5.76,
+    "Roma": 8.99
+  },
+  {
+    "date": "1998-03",
+    "Reggio-Calabria": 11.22,
+    "Milano": 8.09,
+    "Roma": 9.45
+  },
+  {
+    "date": "1998-04",
+    "Reggio-Calabria": 15.52,
+    "Milano": 11.24,
+    "Roma": 13.16
+  },
+  {
+    "date": "1998-05",
+    "Reggio-Calabria": 18.43,
+    "Milano": 17.02,
+    "Roma": 17.48
+  },
+  {
+    "date": "1998-06",
+    "Reggio-Calabria": 24.22,
+    "Milano": 20.81,
+    "Roma": 22.18
+  },
+  {
+    "date": "1998-07",
+    "Reggio-Calabria": 26.29,
+    "Milano": 23.58,
+    "Roma": 25.1
+  },
+  {
+    "date": "1998-08",
+    "Reggio-Calabria": 26.42,
+    "Milano": 24.41,
+    "Roma": 25.81
+  },
+  {
+    "date": "1998-09",
+    "Reggio-Calabria": 22.62,
+    "Milano": 17.43,
+    "Roma": 20.42
+  },
+  {
+    "date": "1998-10",
+    "Reggio-Calabria": 19.22,
+    "Milano": 12.24,
+    "Roma": 16.08
+  },
+  {
+    "date": "1998-11",
+    "Reggio-Calabria": 14.44,
+    "Milano": 4.92,
+    "Roma": 10.2
+  },
+  {
+    "date": "1998-12",
+    "Reggio-Calabria": 11.42,
+    "Milano": 1.8,
+    "Roma": 6.7
+  },
+  {
+    "date": "1999-01",
+    "Reggio-Calabria": 10.75,
+    "Milano": 2.65,
+    "Roma": 7.08
+  },
+  {
+    "date": "1999-02",
+    "Reggio-Calabria": 9.77,
+    "Milano": 2.92,
+    "Roma": 6.14
+  },
+  {
+    "date": "1999-03",
+    "Reggio-Calabria": 12.44,
+    "Milano": 8.19,
+    "Roma": 9.96
+  },
+  {
+    "date": "1999-04",
+    "Reggio-Calabria": 14.92,
+    "Milano": 11.93,
+    "Roma": 12.97
+  },
+  {
+    "date": "1999-05",
+    "Reggio-Calabria": 20.31,
+    "Milano": 17.64,
+    "Roma": 18.66
+  },
+  {
+    "date": "1999-06",
+    "Reggio-Calabria": 23.92,
+    "Milano": 20.22,
+    "Roma": 22.33
+  },
+  {
+    "date": "1999-07",
+    "Reggio-Calabria": 24.71,
+    "Milano": 24.27,
+    "Roma": 23.86
+  },
+  {
+    "date": "1999-08",
+    "Reggio-Calabria": 27.58,
+    "Milano": 22.53,
+    "Roma": 25.52
+  },
+  {
+    "date": "1999-09",
+    "Reggio-Calabria": 23.54,
+    "Milano": 19.02,
+    "Roma": 21.69
+  },
+  {
+    "date": "1999-10",
+    "Reggio-Calabria": 21.01,
+    "Milano": 13.05,
+    "Roma": 17.24
+  },
+  {
+    "date": "1999-11",
+    "Reggio-Calabria": 16.39,
+    "Milano": 5.88,
+    "Roma": 11.46
+  },
+  {
+    "date": "1999-12",
+    "Reggio-Calabria": 12.96,
+    "Milano": 1.67,
+    "Roma": 8.24
+  },
+  {
+    "date": "2000-01",
+    "Reggio-Calabria": 9.98,
+    "Milano": 1.54,
+    "Roma": 5.54
+  },
+  {
+    "date": "2000-02",
+    "Reggio-Calabria": 10.7,
+    "Milano": 5.14,
+    "Roma": 8.19
+  },
+  {
+    "date": "2000-03",
+    "Reggio-Calabria": 12.67,
+    "Milano": 9.11,
+    "Roma": 10.39
+  },
+  {
+    "date": "2000-04",
+    "Reggio-Calabria": 15.42,
+    "Milano": 12.33,
+    "Roma": 14.15
+  },
+  {
+    "date": "2000-05",
+    "Reggio-Calabria": 20.17,
+    "Milano": 17.97,
+    "Roma": 19.22
+  },
+  {
+    "date": "2000-06",
+    "Reggio-Calabria": 23.35,
+    "Milano": 21.83,
+    "Roma": 22.61
+  },
+  {
+    "date": "2000-07",
+    "Reggio-Calabria": 25.64,
+    "Milano": 21.46,
+    "Roma": 23.28
+  },
+  {
+    "date": "2000-08",
+    "Reggio-Calabria": 26.27,
+    "Milano": 22.91,
+    "Roma": 25.67
+  },
+  {
+    "date": "2000-09",
+    "Reggio-Calabria": 23.08,
+    "Milano": 18.73,
+    "Roma": 21.38
+  },
+  {
+    "date": "2000-10",
+    "Reggio-Calabria": 19.34,
+    "Milano": 13.75,
+    "Roma": 17.07
+  },
+  {
+    "date": "2000-11",
+    "Reggio-Calabria": 17.17,
+    "Milano": 7.76,
+    "Roma": 13.29
+  },
+  {
+    "date": "2000-12",
+    "Reggio-Calabria": 14.18,
+    "Milano": 4.54,
+    "Roma": 10.18
+  },
+  {
+    "date": "2001-01",
+    "Reggio-Calabria": 12.93,
+    "Milano": 2.81,
+    "Roma": 9.63
+  },
+  {
+    "date": "2001-02",
+    "Reggio-Calabria": 11.83,
+    "Milano": 5.12,
+    "Roma": 8.75
+  },
+  {
+    "date": "2001-03",
+    "Reggio-Calabria": 15.45,
+    "Milano": 9.26,
+    "Roma": 13.25
+  },
+  {
+    "date": "2001-04",
+    "Reggio-Calabria": 14.61,
+    "Milano": 10.69,
+    "Roma": 12.41
+  },
+  {
+    "date": "2001-05",
+    "Reggio-Calabria": 19.75,
+    "Milano": 17.74,
+    "Roma": 18.96
+  },
+  {
+    "date": "2001-06",
+    "Reggio-Calabria": 22.88,
+    "Milano": 21.04,
+    "Roma": 21.94
+  },
+  {
+    "date": "2001-07",
+    "Reggio-Calabria": 25.65,
+    "Milano": 23.49,
+    "Roma": 24.82
+  },
+  {
+    "date": "2001-08",
+    "Reggio-Calabria": 26.0,
+    "Milano": 24.72,
+    "Roma": 25.6
+  },
+  {
+    "date": "2001-09",
+    "Reggio-Calabria": 23.12,
+    "Milano": 15.99,
+    "Roma": 19.14
+  },
+  {
+    "date": "2001-10",
+    "Reggio-Calabria": 21.92,
+    "Milano": 15.39,
+    "Roma": 18.65
+  },
+  {
+    "date": "2001-11",
+    "Reggio-Calabria": 16.26,
+    "Milano": 6.37,
+    "Roma": 11.86
+  },
+  {
+    "date": "2001-12",
+    "Reggio-Calabria": 10.72,
+    "Milano": 0.8,
+    "Roma": 5.97
+  },
+  {
+    "date": "2002-01",
+    "Reggio-Calabria": 10.13,
+    "Milano": 0.89,
+    "Roma": 5.31
+  },
+  {
+    "date": "2002-02",
+    "Reggio-Calabria": 12.57,
+    "Milano": 5.44,
+    "Roma": 9.93
+  },
+  {
+    "date": "2002-03",
+    "Reggio-Calabria": 14.24,
+    "Milano": 9.98,
+    "Roma": 12.03
+  },
+  {
+    "date": "2002-04",
+    "Reggio-Calabria": 15.38,
+    "Milano": 11.77,
+    "Roma": 13.73
+  },
+  {
+    "date": "2002-05",
+    "Reggio-Calabria": 18.5,
+    "Milano": 15.99,
+    "Roma": 17.93
+  },
+  {
+    "date": "2002-06",
+    "Reggio-Calabria": 23.28,
+    "Milano": 21.74,
+    "Roma": 23.56
+  },
+  {
+    "date": "2002-07",
+    "Reggio-Calabria": 25.48,
+    "Milano": 21.73,
+    "Roma": 23.97
+  },
+  {
+    "date": "2002-08",
+    "Reggio-Calabria": 25.53,
+    "Milano": 20.92,
+    "Roma": 22.88
+  },
+  {
+    "date": "2002-09",
+    "Reggio-Calabria": 22.03,
+    "Milano": 16.84,
+    "Roma": 19.1
+  },
+  {
+    "date": "2002-10",
+    "Reggio-Calabria": 19.14,
+    "Milano": 12.94,
+    "Roma": 16.37
+  },
+  {
+    "date": "2002-11",
+    "Reggio-Calabria": 16.93,
+    "Milano": 9.42,
+    "Roma": 14.19
+  },
+  {
+    "date": "2002-12",
+    "Reggio-Calabria": 12.92,
+    "Milano": 4.57,
+    "Roma": 9.61
+  },
+  {
+    "date": "2003-01",
+    "Reggio-Calabria": 12.13,
+    "Milano": 2.18,
+    "Roma": 7.86
+  },
+  {
+    "date": "2003-02",
+    "Reggio-Calabria": 8.97,
+    "Milano": 1.39,
+    "Roma": 5.04
+  },
+  {
+    "date": "2003-03",
+    "Reggio-Calabria": 11.92,
+    "Milano": 9.16,
+    "Roma": 10.05
+  },
+  {
+    "date": "2003-04",
+    "Reggio-Calabria": 14.61,
+    "Milano": 11.63,
+    "Roma": 13.11
+  },
+  {
+    "date": "2003-05",
+    "Reggio-Calabria": 20.6,
+    "Milano": 19.72,
+    "Roma": 20.12
+  },
+  {
+    "date": "2003-06",
+    "Reggio-Calabria": 25.18,
+    "Milano": 26.42,
+    "Roma": 25.88
+  },
+  {
+    "date": "2003-07",
+    "Reggio-Calabria": 27.35,
+    "Milano": 25.81,
+    "Roma": 26.6
+  },
+  {
+    "date": "2003-08",
+    "Reggio-Calabria": 27.37,
+    "Milano": 27.3,
+    "Roma": 27.95
+  },
+  {
+    "date": "2003-09",
+    "Reggio-Calabria": 23.04,
+    "Milano": 18.22,
+    "Roma": 20.91
+  },
+  {
+    "date": "2003-10",
+    "Reggio-Calabria": 20.66,
+    "Milano": 11.17,
+    "Roma": 16.47
+  },
+  {
+    "date": "2003-11",
+    "Reggio-Calabria": 17.08,
+    "Milano": 7.97,
+    "Roma": 13.29
+  },
+  {
+    "date": "2003-12",
+    "Reggio-Calabria": 12.85,
+    "Milano": 3.96,
+    "Roma": 8.5
+  },
+  {
+    "date": "2004-01",
+    "Reggio-Calabria": 10.89,
+    "Milano": 1.65,
+    "Roma": 6.52
+  },
+  {
+    "date": "2004-02",
+    "Reggio-Calabria": 11.52,
+    "Milano": 3.44,
+    "Roma": 8.42
+  },
+  {
+    "date": "2004-03",
+    "Reggio-Calabria": 12.27,
+    "Milano": 6.75,
+    "Roma": 9.66
+  },
+  {
+    "date": "2004-04",
+    "Reggio-Calabria": 15.14,
+    "Milano": 11.44,
+    "Roma": 13.08
+  },
+  {
+    "date": "2004-05",
+    "Reggio-Calabria": 17.2,
+    "Milano": 14.93,
+    "Roma": 15.85
+  },
+  {
+    "date": "2004-06",
+    "Reggio-Calabria": 22.78,
+    "Milano": 21.43,
+    "Roma": 21.47
+  },
+  {
+    "date": "2004-07",
+    "Reggio-Calabria": 25.51,
+    "Milano": 23.83,
+    "Roma": 24.81
+  },
+  {
+    "date": "2004-08",
+    "Reggio-Calabria": 26.39,
+    "Milano": 23.58,
+    "Roma": 24.64
+  },
+  {
+    "date": "2004-09",
+    "Reggio-Calabria": 22.91,
+    "Milano": 19.68,
+    "Roma": 21.47
+  },
+  {
+    "date": "2004-10",
+    "Reggio-Calabria": 21.16,
+    "Milano": 14.8,
+    "Roma": 18.47
+  },
+  {
+    "date": "2004-11",
+    "Reggio-Calabria": 15.95,
+    "Milano": 7.57,
+    "Roma": 12.56
+  },
+  {
+    "date": "2004-12",
+    "Reggio-Calabria": 14.11,
+    "Milano": 3.3,
+    "Roma": 10.14
+  },
+  {
+    "date": "2005-01",
+    "Reggio-Calabria": 10.12,
+    "Milano": 1.5,
+    "Roma": 5.59
+  },
+  {
+    "date": "2005-02",
+    "Reggio-Calabria": 9.65,
+    "Milano": 1.71,
+    "Roma": 5.32
+  },
+  {
+    "date": "2005-03",
+    "Reggio-Calabria": 12.2,
+    "Milano": 7.65,
+    "Roma": 9.62
+  },
+  {
+    "date": "2005-04",
+    "Reggio-Calabria": 14.32,
+    "Milano": 11.43,
+    "Roma": 12.56
+  },
+  {
+    "date": "2005-05",
+    "Reggio-Calabria": 19.79,
+    "Milano": 18.21,
+    "Roma": 18.97
+  },
+  {
+    "date": "2005-06",
+    "Reggio-Calabria": 22.95,
+    "Milano": 22.94,
+    "Roma": 22.89
+  },
+  {
+    "date": "2005-07",
+    "Reggio-Calabria": 26.17,
+    "Milano": 23.87,
+    "Roma": 25.48
+  },
+  {
+    "date": "2005-08",
+    "Reggio-Calabria": 25.03,
+    "Milano": 21.31,
+    "Roma": 23.27
+  },
+  {
+    "date": "2005-09",
+    "Reggio-Calabria": 22.63,
+    "Milano": 18.38,
+    "Roma": 20.93
+  },
+  {
+    "date": "2005-10",
+    "Reggio-Calabria": 19.1,
+    "Milano": 12.64,
+    "Roma": 16.18
+  },
+  {
+    "date": "2005-11",
+    "Reggio-Calabria": 15.58,
+    "Milano": 6.42,
+    "Roma": 11.95
+  },
+  {
+    "date": "2005-12",
+    "Reggio-Calabria": 12.05,
+    "Milano": 0.45,
+    "Roma": 7.32
+  },
+  {
+    "date": "2006-01",
+    "Reggio-Calabria": 10.15,
+    "Milano": 0.04,
+    "Roma": 5.63
+  },
+  {
+    "date": "2006-02",
+    "Reggio-Calabria": 10.77,
+    "Milano": 2.14,
+    "Roma": 7.33
+  },
+  {
+    "date": "2006-03",
+    "Reggio-Calabria": 12.43,
+    "Milano": 6.36,
+    "Roma": 9.54
+  },
+  {
+    "date": "2006-04",
+    "Reggio-Calabria": 15.88,
+    "Milano": 12.11,
+    "Roma": 13.94
+  },
+  {
+    "date": "2006-05",
+    "Reggio-Calabria": 20.17,
+    "Milano": 16.89,
+    "Roma": 18.29
+  },
+  {
+    "date": "2006-06",
+    "Reggio-Calabria": 23.2,
+    "Milano": 22.72,
+    "Roma": 21.8
+  },
+  {
+    "date": "2006-07",
+    "Reggio-Calabria": 25.99,
+    "Milano": 26.73,
+    "Roma": 26.5
+  },
+  {
+    "date": "2006-08",
+    "Reggio-Calabria": 25.7,
+    "Milano": 20.27,
+    "Roma": 23.61
+  },
+  {
+    "date": "2006-09",
+    "Reggio-Calabria": 22.77,
+    "Milano": 19.95,
+    "Roma": 21.63
+  },
+  {
+    "date": "2006-10",
+    "Reggio-Calabria": 20.18,
+    "Milano": 14.81,
+    "Roma": 17.94
+  },
+  {
+    "date": "2006-11",
+    "Reggio-Calabria": 15.26,
+    "Milano": 9.15,
+    "Roma": 12.28
+  },
+  {
+    "date": "2006-12",
+    "Reggio-Calabria": 13.75,
+    "Milano": 4.37,
+    "Roma": 9.55
+  },
+  {
+    "date": "2007-01",
+    "Reggio-Calabria": 12.48,
+    "Milano": 5.01,
+    "Roma": 9.35
+  },
+  {
+    "date": "2007-02",
+    "Reggio-Calabria": 12.46,
+    "Milano": 6.35,
+    "Roma": 9.66
+  },
+  {
+    "date": "2007-03",
+    "Reggio-Calabria": 13.38,
+    "Milano": 8.85,
+    "Roma": 11.09
+  },
+  {
+    "date": "2007-04",
+    "Reggio-Calabria": 15.91,
+    "Milano": 15.91,
+    "Roma": 15.33
+  },
+  {
+    "date": "2007-05",
+    "Reggio-Calabria": 19.3,
+    "Milano": 18.41,
+    "Roma": 18.02
+  },
+  {
+    "date": "2007-06",
+    "Reggio-Calabria": 23.86,
+    "Milano": 20.65,
+    "Roma": 21.97
+  },
+  {
+    "date": "2007-07",
+    "Reggio-Calabria": 26.01,
+    "Milano": 24.31,
+    "Roma": 25.2
+  },
+  {
+    "date": "2007-08",
+    "Reggio-Calabria": 26.49,
+    "Milano": 21.52,
+    "Roma": 24.94
+  },
+  {
+    "date": "2007-09",
+    "Reggio-Calabria": 22.82,
+    "Milano": 17.6,
+    "Roma": 20.32
+  },
+  {
+    "date": "2007-10",
+    "Reggio-Calabria": 19.19,
+    "Milano": 12.73,
+    "Roma": 16.37
+  },
+  {
+    "date": "2007-11",
+    "Reggio-Calabria": 14.78,
+    "Milano": 6.5,
+    "Roma": 10.88
+  },
+  {
+    "date": "2007-12",
+    "Reggio-Calabria": 11.75,
+    "Milano": 2.45,
+    "Roma": 6.99
+  },
+  {
+    "date": "2008-01",
+    "Reggio-Calabria": 11.96,
+    "Milano": 3.91,
+    "Roma": 8.39
+  },
+  {
+    "date": "2008-02",
+    "Reggio-Calabria": 10.71,
+    "Milano": 4.82,
+    "Roma": 7.98
+  },
+  {
+    "date": "2008-03",
+    "Reggio-Calabria": 13.03,
+    "Milano": 8.01,
+    "Roma": 10.35
+  },
+  {
+    "date": "2008-04",
+    "Reggio-Calabria": 15.56,
+    "Milano": 11.48,
+    "Roma": 13.63
+  },
+  {
+    "date": "2008-05",
+    "Reggio-Calabria": 19.46,
+    "Milano": 16.79,
+    "Roma": 17.94
+  },
+  {
+    "date": "2008-06",
+    "Reggio-Calabria": 23.15,
+    "Milano": 20.27,
+    "Roma": 21.91
+  },
+  {
+    "date": "2008-07",
+    "Reggio-Calabria": 25.93,
+    "Milano": 22.1,
+    "Roma": 25.17
+  },
+  {
+    "date": "2008-08",
+    "Reggio-Calabria": 26.16,
+    "Milano": 22.76,
+    "Roma": 25.76
+  },
+  {
+    "date": "2008-09",
+    "Reggio-Calabria": 23.19,
+    "Milano": 17.05,
+    "Roma": 20.59
+  },
+  {
+    "date": "2008-10",
+    "Reggio-Calabria": 19.67,
+    "Milano": 13.69,
+    "Roma": 17.13
+  },
+  {
+    "date": "2008-11",
+    "Reggio-Calabria": 16.29,
+    "Milano": 7.59,
+    "Roma": 12.63
+  },
+  {
+    "date": "2008-12",
+    "Reggio-Calabria": 13.02,
+    "Milano": 2.97,
+    "Roma": 8.43
+  },
+  {
+    "date": "2009-01",
+    "Reggio-Calabria": 12.09,
+    "Milano": 0.66,
+    "Roma": 7.87
+  },
+  {
+    "date": "2009-02",
+    "Reggio-Calabria": 10.11,
+    "Milano": 3.76,
+    "Roma": 7.17
+  },
+  {
+    "date": "2009-03",
+    "Reggio-Calabria": 12.57,
+    "Milano": 7.99,
+    "Roma": 10.45
+  },
+  {
+    "date": "2009-04",
+    "Reggio-Calabria": 15.02,
+    "Milano": 12.87,
+    "Roma": 14.15
+  },
+  {
+    "date": "2009-05",
+    "Reggio-Calabria": 19.75,
+    "Milano": 18.94,
+    "Roma": 19.62
+  },
+  {
+    "date": "2009-06",
+    "Reggio-Calabria": 22.88,
+    "Milano": 21.74,
+    "Roma": 21.79
+  },
+  {
+    "date": "2009-07",
+    "Reggio-Calabria": 25.76,
+    "Milano": 23.58,
+    "Roma": 25.45
+  },
+  {
+    "date": "2009-08",
+    "Reggio-Calabria": 27.2,
+    "Milano": 24.78,
+    "Roma": 26.64
+  },
+  {
+    "date": "2009-09",
+    "Reggio-Calabria": 23.38,
+    "Milano": 19.7,
+    "Roma": 21.93
+  },
+  {
+    "date": "2009-10",
+    "Reggio-Calabria": 18.42,
+    "Milano": 13.12,
+    "Roma": 15.82
+  },
+  {
+    "date": "2009-11",
+    "Reggio-Calabria": 15.78,
+    "Milano": 8.53,
+    "Roma": 12.38
+  },
+  {
+    "date": "2009-12",
+    "Reggio-Calabria": 13.79,
+    "Milano": 1.78,
+    "Roma": 8.99
+  },
+  {
+    "date": "2010-01",
+    "Reggio-Calabria": 11.51,
+    "Milano": 0.99,
+    "Roma": 7.07
+  },
+  {
+    "date": "2010-02",
+    "Reggio-Calabria": 11.94,
+    "Milano": 3.21,
+    "Roma": 8.14
+  },
+  {
+    "date": "2010-03",
+    "Reggio-Calabria": 12.89,
+    "Milano": 6.99,
+    "Roma": 10.21
+  },
+  {
+    "date": "2010-04",
+    "Reggio-Calabria": 15.64,
+    "Milano": 12.03,
+    "Roma": 13.83
+  },
+  {
+    "date": "2010-05",
+    "Reggio-Calabria": 18.7,
+    "Milano": 15.59,
+    "Roma": 16.67
+  },
+  {
+    "date": "2010-06",
+    "Reggio-Calabria": 22.43,
+    "Milano": 20.79,
+    "Roma": 21.2
+  },
+  {
+    "date": "2010-07",
+    "Reggio-Calabria": 25.97,
+    "Milano": 25.36,
+    "Roma": 26.11
+  },
+  {
+    "date": "2010-08",
+    "Reggio-Calabria": 25.53,
+    "Milano": 21.21,
+    "Roma": 24.6
+  },
+  {
+    "date": "2010-09",
+    "Reggio-Calabria": 22.32,
+    "Milano": 16.98,
+    "Roma": 20.68
+  },
+  {
+    "date": "2010-10",
+    "Reggio-Calabria": 19.07,
+    "Milano": 11.48,
+    "Roma": 16.11
+  },
+  {
+    "date": "2010-11",
+    "Reggio-Calabria": 16.52,
+    "Milano": 7.56,
+    "Roma": 12.55
+  },
+  {
+    "date": "2010-12",
+    "Reggio-Calabria": 12.7,
+    "Milano": 0.9,
+    "Roma": 7.51
+  },
+  {
+    "date": "2011-01",
+    "Reggio-Calabria": 11.53,
+    "Milano": 2.02,
+    "Roma": 7.09
+  },
+  {
+    "date": "2011-02",
+    "Reggio-Calabria": 10.66,
+    "Milano": 4.6,
+    "Roma": 7.1
+  },
+  {
+    "date": "2011-03",
+    "Reggio-Calabria": 12.3,
+    "Milano": 8.08,
+    "Roma": 9.69
+  },
+  {
+    "date": "2011-04",
+    "Reggio-Calabria": 15.36,
+    "Milano": 15.08,
+    "Roma": 14.4
+  },
+  {
+    "date": "2011-05",
+    "Reggio-Calabria": 18.27,
+    "Milano": 19.19,
+    "Roma": 18.38
+  },
+  {
+    "date": "2011-06",
+    "Reggio-Calabria": 22.48,
+    "Milano": 20.45,
+    "Roma": 22.52
+  },
+  {
+    "date": "2011-07",
+    "Reggio-Calabria": 25.77,
+    "Milano": 21.7,
+    "Roma": 23.34
+  },
+  {
+    "date": "2011-08",
+    "Reggio-Calabria": 25.67,
+    "Milano": 24.38,
+    "Roma": 25.77
+  },
+  {
+    "date": "2011-09",
+    "Reggio-Calabria": 24.21,
+    "Milano": 20.57,
+    "Roma": 23.25
+  },
+  {
+    "date": "2011-10",
+    "Reggio-Calabria": 18.61,
+    "Milano": 13.11,
+    "Roma": 16.96
+  },
+  {
+    "date": "2011-11",
+    "Reggio-Calabria": 15.92,
+    "Milano": 7.37,
+    "Roma": 12.07
+  },
+  {
+    "date": "2011-12",
+    "Reggio-Calabria": 12.98,
+    "Milano": 3.39,
+    "Roma": 9.26
+  },
+  {
+    "date": "2012-01",
+    "Reggio-Calabria": 10.81,
+    "Milano": 2.14,
+    "Roma": 6.84
+  },
+  {
+    "date": "2012-02",
+    "Reggio-Calabria": 9.61,
+    "Milano": 1.32,
+    "Roma": 4.39
+  },
+  {
+    "date": "2012-03",
+    "Reggio-Calabria": 13.25,
+    "Milano": 10.82,
+    "Roma": 12.16
+  },
+  {
+    "date": "2012-04",
+    "Reggio-Calabria": 15.81,
+    "Milano": 11.16,
+    "Roma": 13.6
+  },
+  {
+    "date": "2012-05",
+    "Reggio-Calabria": 18.47,
+    "Milano": 16.13,
+    "Roma": 17.1
+  },
+  {
+    "date": "2012-06",
+    "Reggio-Calabria": 24.42,
+    "Milano": 21.39,
+    "Roma": 23.4
+  },
+  {
+    "date": "2012-07",
+    "Reggio-Calabria": 27.05,
+    "Milano": 23.78,
+    "Roma": 26.01
+  },
+  {
+    "date": "2012-08",
+    "Reggio-Calabria": 27.83,
+    "Milano": 25.24,
+    "Roma": 27.15
+  },
+  {
+    "date": "2012-09",
+    "Reggio-Calabria": 24.19,
+    "Milano": 18.78,
+    "Roma": 21.47
+  },
+  {
+    "date": "2012-10",
+    "Reggio-Calabria": 21.05,
+    "Milano": 13.36,
+    "Roma": 17.63
+  },
+  {
+    "date": "2012-11",
+    "Reggio-Calabria": 17.33,
+    "Milano": 9.02,
+    "Roma": 14.04
+  },
+  {
+    "date": "2012-12",
+    "Reggio-Calabria": 12.29,
+    "Milano": 1.76,
+    "Roma": 7.87
+  },
+  {
+    "date": "2013-01",
+    "Reggio-Calabria": 11.9,
+    "Milano": 2.73,
+    "Roma": 7.3
+  },
+  {
+    "date": "2013-02",
+    "Reggio-Calabria": 10.51,
+    "Milano": 2.08,
+    "Roma": 6.52
+  },
+  {
+    "date": "2013-03",
+    "Reggio-Calabria": 13.23,
+    "Milano": 5.86,
+    "Roma": 10.48
+  },
+  {
+    "date": "2013-04",
+    "Reggio-Calabria": 16.52,
+    "Milano": 12.23,
+    "Roma": 14.87
+  },
+  {
+    "date": "2013-05",
+    "Reggio-Calabria": 19.26,
+    "Milano": 14.75,
+    "Roma": 16.88
+  },
+  {
+    "date": "2013-06",
+    "Reggio-Calabria": 22.15,
+    "Milano": 19.87,
+    "Roma": 21.28
+  },
+  {
+    "date": "2013-07",
+    "Reggio-Calabria": 25.38,
+    "Milano": 24.54,
+    "Roma": 25.42
+  },
+  {
+    "date": "2013-08",
+    "Reggio-Calabria": 26.46,
+    "Milano": 23.08,
+    "Roma": 25.94
+  },
+  {
+    "date": "2013-09",
+    "Reggio-Calabria": 23.29,
+    "Milano": 18.75,
+    "Roma": 21.24
+  },
+  {
+    "date": "2013-10",
+    "Reggio-Calabria": 21.19,
+    "Milano": 14.16,
+    "Roma": 18.05
+  },
+  {
+    "date": "2013-11",
+    "Reggio-Calabria": 16.09,
+    "Milano": 7.99,
+    "Roma": 12.57
+  },
+  {
+    "date": "2013-12",
+    "Reggio-Calabria": 12.79,
+    "Milano": 3.3,
+    "Roma": 8.47
+  },
+  {
+    "date": "2014-01",
+    "Reggio-Calabria": 12.5,
+    "Milano": 4.36,
+    "Roma": 9.28
+  },
+  {
+    "date": "2014-02",
+    "Reggio-Calabria": 13.09,
+    "Milano": 6.06,
+    "Roma": 10.7
+  },
+  {
+    "date": "2014-03",
+    "Reggio-Calabria": 12.71,
+    "Milano": 9.78,
+    "Roma": 10.54
+  },
+  {
+    "date": "2014-04",
+    "Reggio-Calabria": 15.25,
+    "Milano": 13.72,
+    "Roma": 14.07
+  },
+  {
+    "date": "2014-05",
+    "Reggio-Calabria": 18.14,
+    "Milano": 16.38,
+    "Roma": 16.82
+  },
+  {
+    "date": "2014-06",
+    "Reggio-Calabria": 23.15,
+    "Milano": 21.78,
+    "Roma": 22.06
+  },
+  {
+    "date": "2014-07",
+    "Reggio-Calabria": 24.71,
+    "Milano": 21.21,
+    "Roma": 23.03
+  },
+  {
+    "date": "2014-08",
+    "Reggio-Calabria": 26.07,
+    "Milano": 20.24,
+    "Roma": 24.45
+  },
+  {
+    "date": "2014-09",
+    "Reggio-Calabria": 23.78,
+    "Milano": 18.34,
+    "Roma": 21.54
+  },
+  {
+    "date": "2014-10",
+    "Reggio-Calabria": 20.13,
+    "Milano": 14.9,
+    "Roma": 18.47
+  },
+  {
+    "date": "2014-11",
+    "Reggio-Calabria": 17.53,
+    "Milano": 10.12,
+    "Roma": 14.56
+  },
+  {
+    "date": "2014-12",
+    "Reggio-Calabria": 13.16,
+    "Milano": 5.18,
+    "Roma": 9.48
+  },
+  {
+    "date": "2015-01",
+    "Reggio-Calabria": 11.6,
+    "Milano": 3.63,
+    "Roma": 8.04
+  },
+  {
+    "date": "2015-02",
+    "Reggio-Calabria": 10.76,
+    "Milano": 3.86,
+    "Roma": 8.07
+  },
+  {
+    "date": "2015-03",
+    "Reggio-Calabria": 12.74,
+    "Milano": 8.75,
+    "Roma": 10.57
+  },
+  {
+    "date": "2015-04",
+    "Reggio-Calabria": 14.96,
+    "Milano": 13.02,
+    "Roma": 13.52
+  },
+  {
+    "date": "2015-05",
+    "Reggio-Calabria": 19.77,
+    "Milano": 17.45,
+    "Roma": 18.75
+  },
+  {
+    "date": "2015-06",
+    "Reggio-Calabria": 22.87,
+    "Milano": 21.7,
+    "Roma": 23.04
+  },
+  {
+    "date": "2015-07",
+    "Reggio-Calabria": 27.32,
+    "Milano": 27.03,
+    "Roma": 27.8
+  },
+  {
+    "date": "2015-08",
+    "Reggio-Calabria": 26.7,
+    "Milano": 23.77,
+    "Roma": 26.02
+  },
+  {
+    "date": "2015-09",
+    "Reggio-Calabria": 23.99,
+    "Milano": 17.78,
+    "Roma": 21.92
+  },
+  {
+    "date": "2015-10",
+    "Reggio-Calabria": 20.2,
+    "Milano": 12.89,
+    "Roma": 16.91
+  },
+  {
+    "date": "2015-11",
+    "Reggio-Calabria": 16.06,
+    "Milano": 8.22,
+    "Roma": 12.38
+  },
+  {
+    "date": "2015-12",
+    "Reggio-Calabria": 13.14,
+    "Milano": 4.81,
+    "Roma": 8.71
+  },
+  {
+    "date": "2016-01",
+    "Reggio-Calabria": 12.06,
+    "Milano": 2.84,
+    "Roma": 8.93
+  },
+  {
+    "date": "2016-02",
+    "Reggio-Calabria": 13.63,
+    "Milano": 6.14,
+    "Roma": 11.07
+  },
+  {
+    "date": "2016-03",
+    "Reggio-Calabria": 12.93,
+    "Milano": 8.25,
+    "Roma": 10.87
+  },
+  {
+    "date": "2016-04",
+    "Reggio-Calabria": 17.04,
+    "Milano": 13.19,
+    "Roma": 15.46
+  },
+  {
+    "date": "2016-05",
+    "Reggio-Calabria": 18.54,
+    "Milano": 15.66,
+    "Roma": 17.01
+  },
+  {
+    "date": "2016-06",
+    "Reggio-Calabria": 22.59,
+    "Milano": 20.1,
+    "Roma": 21.69
+  },
+  {
+    "date": "2016-07",
+    "Reggio-Calabria": 25.99,
+    "Milano": 23.58,
+    "Roma": 25.94
+  },
+  {
+    "date": "2016-08",
+    "Reggio-Calabria": 25.09,
+    "Milano": 22.55,
+    "Roma": 25.45
+  },
+  {
+    "date": "2016-09",
+    "Reggio-Calabria": 22.57,
+    "Milano": 20.34,
+    "Roma": 21.57
+  },
+  {
+    "date": "2016-10",
+    "Reggio-Calabria": 20.43,
+    "Milano": 12.34,
+    "Roma": 16.85
+  },
+  {
+    "date": "2016-11",
+    "Reggio-Calabria": 16.85,
+    "Milano": 7.88,
+    "Roma": 12.9
+  },
+  {
+    "date": "2016-12",
+    "Reggio-Calabria": 13.1,
+    "Milano": 3.64,
+    "Roma": 7.78
+  },
+  {
+    "date": "2017-01",
+    "Reggio-Calabria": 9.75,
+    "Milano": 0.55,
+    "Roma": 4.99
+  },
+  {
+    "date": "2017-02",
+    "Reggio-Calabria": 12.4,
+    "Milano": 5.95,
+    "Roma": 9.95
+  },
+  {
+    "date": "2017-03",
+    "Reggio-Calabria": 13.67,
+    "Milano": 11.13,
+    "Roma": 11.85
+  },
+  {
+    "date": "2017-04",
+    "Reggio-Calabria": 15.19,
+    "Milano": 13.94,
+    "Roma": 14.15
+  },
+  {
+    "date": "2017-05",
+    "Reggio-Calabria": 19.41,
+    "Milano": 17.87,
+    "Roma": 19.16
+  },
+  {
+    "date": "2017-06",
+    "Reggio-Calabria": 24.19,
+    "Milano": 23.58,
+    "Roma": 24.43
+  },
+  {
+    "date": "2017-07",
+    "Reggio-Calabria": 26.59,
+    "Milano": 23.77,
+    "Roma": 25.88
+  },
+  {
+    "date": "2017-08",
+    "Reggio-Calabria": 27.69,
+    "Milano": 24.73,
+    "Roma": 27.31
+  },
+  {
+    "date": "2017-09",
+    "Reggio-Calabria": 22.94,
+    "Milano": 17.77,
+    "Roma": 19.31
+  },
+  {
+    "date": "2017-10",
+    "Reggio-Calabria": 19.7,
+    "Milano": 15.18,
+    "Roma": 16.4
+  },
+  {
+    "date": "2017-11",
+    "Reggio-Calabria": 15.31,
+    "Milano": 7.83,
+    "Roma": 11.36
+  },
+  {
+    "date": "2017-12",
+    "Reggio-Calabria": 12.0,
+    "Milano": 1.77,
+    "Roma": 7.58
+  },
+  {
+    "date": "2018-01",
+    "Reggio-Calabria": 12.74,
+    "Milano": 4.96,
+    "Roma": 9.46
+  },
+  {
+    "date": "2018-02",
+    "Reggio-Calabria": 11.22,
+    "Milano": 3.4,
+    "Roma": 6.42
+  },
+  {
+    "date": "2018-03",
+    "Reggio-Calabria": 13.67,
+    "Milano": 6.66,
+    "Roma": 10.1
+  },
+  {
+    "date": "2018-04",
+    "Reggio-Calabria": 16.87,
+    "Milano": 14.84,
+    "Roma": 15.63
+  },
+  {
+    "date": "2018-05",
+    "Reggio-Calabria": 19.64,
+    "Milano": 17.78,
+    "Roma": 18.31
+  },
+  {
+    "date": "2018-06",
+    "Reggio-Calabria": 22.85,
+    "Milano": 21.89,
+    "Roma": 22.39
+  },
+  {
+    "date": "2018-07",
+    "Reggio-Calabria": 25.95,
+    "Milano": 24.07,
+    "Roma": 26.09
+  },
+  {
+    "date": "2018-08",
+    "Reggio-Calabria": 26.1,
+    "Milano": 24.57,
+    "Roma": 25.72
+  },
+  {
+    "date": "2018-09",
+    "Reggio-Calabria": 24.26,
+    "Milano": 20.59,
+    "Roma": 21.88
+  },
+  {
+    "date": "2018-10",
+    "Reggio-Calabria": 20.38,
+    "Milano": 15.82,
+    "Roma": 18.05
+  },
+  {
+    "date": "2018-11",
+    "Reggio-Calabria": 16.97,
+    "Milano": 9.84,
+    "Roma": 12.89
+  },
+  {
+    "date": "2018-12",
+    "Reggio-Calabria": 13.61,
+    "Milano": 3.18,
+    "Roma": 8.9
+  },
+  {
+    "date": "2019-01",
+    "Reggio-Calabria": 10.08,
+    "Milano": 2.71,
+    "Roma": 5.93
+  },
+  {
+    "date": "2019-02",
+    "Reggio-Calabria": 11.12,
+    "Milano": 5.38,
+    "Roma": 8.9
+  },
+  {
+    "date": "2019-03",
+    "Reggio-Calabria": 13.38,
+    "Milano": 10.46,
+    "Roma": 11.89
+  },
+  {
+    "date": "2019-04",
+    "Reggio-Calabria": 14.93,
+    "Milano": 12.85,
+    "Roma": 13.36
+  },
+  {
+    "date": "2019-05",
+    "Reggio-Calabria": 16.52,
+    "Milano": 14.77,
+    "Roma": 14.69
+  },
+  {
+    "date": "2019-06",
+    "Reggio-Calabria": 24.73,
+    "Milano": 23.74,
+    "Roma": 24.29
+  },
+  {
+    "date": "2019-07",
+    "Reggio-Calabria": 26.9,
+    "Milano": 25.87,
+    "Roma": 26.31
+  },
+  {
+    "date": "2019-08",
+    "Reggio-Calabria": 27.39,
+    "Milano": 24.82,
+    "Roma": 26.41
+  },
+  {
+    "date": "2019-09",
+    "Reggio-Calabria": 24.22,
+    "Milano": 19.83,
+    "Roma": 22.02
+  },
+  {
+    "date": "2019-10",
+    "Reggio-Calabria": 21.06,
+    "Milano": 15.63,
+    "Roma": 17.76
+  },
+  {
+    "date": "2019-11",
+    "Reggio-Calabria": 16.62,
+    "Milano": 9.2,
+    "Roma": 13.68
+  },
+  {
+    "date": "2019-12",
+    "Reggio-Calabria": 14.05,
+    "Milano": 5.53,
+    "Roma": 10.1
+  },
+  {
+    "date": "2020-01",
+    "Reggio-Calabria": 12.15,
+    "Milano": 2.82,
+    "Roma": 7.71
+  },
+  {
+    "date": "2020-02",
+    "Reggio-Calabria": 12.92,
+    "Milano": 7.29,
+    "Roma": 10.22
+  },
+  {
+    "date": "2020-03",
+    "Reggio-Calabria": 12.66,
+    "Milano": 8.75,
+    "Roma": 10.8
+  },
+  {
+    "date": "2020-04",
+    "Reggio-Calabria": 14.92,
+    "Milano": 13.9,
+    "Roma": 13.99
+  },
+  {
+    "date": "2020-05",
+    "Reggio-Calabria": 19.54,
+    "Milano": 18.49,
+    "Roma": 19.35
+  },
+  {
+    "date": "2020-06",
+    "Reggio-Calabria": 22.21,
+    "Milano": 20.99,
+    "Roma": 21.45
+  },
+  {
+    "date": "2020-07",
+    "Reggio-Calabria": 25.47,
+    "Milano": 24.71,
+    "Roma": 26.13
+  },
+  {
+    "date": "2020-08",
+    "Reggio-Calabria": 26.85,
+    "Milano": 24.47,
+    "Roma": 26.8
+  },
+  {
+    "date": "2020-09",
+    "Reggio-Calabria": 24.41,
+    "Milano": 19.87,
+    "Roma": 21.81
+  },
+  {
+    "date": "2020-10",
+    "Reggio-Calabria": 19.17,
+    "Milano": 12.89,
+    "Roma": 15.24
+  },
+  {
+    "date": "2020-11",
+    "Reggio-Calabria": 16.85,
+    "Milano": 8.5,
+    "Roma": 12.64
+  },
+  {
+    "date": "2020-12",
+    "Reggio-Calabria": 13.56,
+    "Milano": 3.88,
+    "Roma": 8.84
+  },
+  {
+    "date": "2021-01",
+    "Reggio-Calabria": 12.64,
+    "Milano": 2.24,
+    "Roma": 7.12
+  },
+  {
+    "date": "2021-02",
+    "Reggio-Calabria": 12.63,
+    "Milano": 6.8,
+    "Roma": 9.74
+  },
+  {
+    "date": "2021-03",
+    "Reggio-Calabria": 12.33,
+    "Milano": 9.05,
+    "Roma": 9.89
+  },
+  {
+    "date": "2021-04",
+    "Reggio-Calabria": 14.44,
+    "Milano": 11.66,
+    "Roma": 12.21
+  },
+  {
+    "date": "2021-05",
+    "Reggio-Calabria": 18.6,
+    "Milano": 15.9,
+    "Roma": 17.03
+  },
+  {
+    "date": "2021-06",
+    "Reggio-Calabria": 24.37,
+    "Milano": 24.11,
+    "Roma": 23.22
+  },
+  {
+    "date": "2021-07",
+    "Reggio-Calabria": 26.97,
+    "Milano": 23.67,
+    "Roma": 26.29
+  },
+  {
+    "date": "2021-08",
+    "Reggio-Calabria": 28.34,
+    "Milano": 23.45,
+    "Roma": 26.08
+  },
+  {
+    "date": "2021-09",
+    "Reggio-Calabria": 24.21,
+    "Milano": 20.71,
+    "Roma": 22.73
+  },
+  {
+    "date": "2021-10",
+    "Reggio-Calabria": 19.18,
+    "Milano": 13.01,
+    "Roma": 16.0
+  },
+  {
+    "date": "2021-11",
+    "Reggio-Calabria": 17.25,
+    "Milano": 8.11,
+    "Roma": 13.01
+  },
+  {
+    "date": "2021-12",
+    "Reggio-Calabria": 12.71,
+    "Milano": 2.45,
+    "Roma": 8.75
+  },
+  {
+    "date": "2022-01",
+    "Reggio-Calabria": 11.31,
+    "Milano": 2.92,
+    "Roma": 7.02
+  },
+  {
+    "date": "2022-02",
+    "Reggio-Calabria": 11.95,
+    "Milano": 6.59,
+    "Roma": 9.39
+  },
+  {
+    "date": "2022-03",
+    "Reggio-Calabria": 11.53,
+    "Milano": 8.32,
+    "Roma": 9.85
+  },
+  {
+    "date": "2022-04",
+    "Reggio-Calabria": 15.18,
+    "Milano": 12.86,
+    "Roma": 13.34
+  },
+  {
+    "date": "2022-05",
+    "Reggio-Calabria": 19.93,
+    "Milano": 19.95,
+    "Roma": 20.39
+  },
+  {
+    "date": "2022-06",
+    "Reggio-Calabria": 26.37,
+    "Milano": 24.91,
+    "Roma": 26.2
+  },
+  {
+    "date": "2022-07",
+    "Reggio-Calabria": 27.81,
+    "Milano": 28.17,
+    "Roma": 28.1
+  },
+  {
+    "date": "2022-08",
+    "Reggio-Calabria": 27.42,
+    "Milano": 25.35,
+    "Roma": 26.46
+  },
+  {
+    "date": "2022-09",
+    "Reggio-Calabria": 24.96,
+    "Milano": 19.41,
+    "Roma": 21.15
+  },
+  {
+    "date": "2022-10",
+    "Reggio-Calabria": 20.86,
+    "Milano": 16.72,
+    "Roma": 18.42
+  },
+  {
+    "date": "2022-11",
+    "Reggio-Calabria": 16.84,
+    "Milano": 9.14,
+    "Roma": 12.87
+  },
+  {
+    "date": "2022-12",
+    "Reggio-Calabria": 15.26,
+    "Milano": 4.89,
+    "Roma": 11.03
+  },
+  {
+    "date": "2023-01",
+    "Reggio-Calabria": 11.98,
+    "Milano": 4.65,
+    "Roma": 8.24
+  },
+  {
+    "date": "2023-02",
+    "Reggio-Calabria": 11.18,
+    "Milano": 6.07,
+    "Roma": 7.91
+  },
+  {
+    "date": "2023-03",
+    "Reggio-Calabria": 13.48,
+    "Milano": 10.6,
+    "Roma": 11.59
+  },
+  {
+    "date": "2023-04",
+    "Reggio-Calabria": 14.63,
+    "Milano": 12.94,
+    "Roma": 12.78
+  },
+  {
+    "date": "2023-05",
+    "Reggio-Calabria": 17.97,
+    "Milano": 17.24,
+    "Roma": 17.58
+  },
+  {
+    "date": "2023-06",
+    "Reggio-Calabria": 22.83,
+    "Milano": 22.92,
+    "Roma": 22.47
+  },
+  {
+    "date": "2023-07",
+    "Reggio-Calabria": 28.23,
+    "Milano": 24.39,
+    "Roma": 27.46
+  },
+  {
+    "date": "2023-08",
+    "Reggio-Calabria": 26.42,
+    "Milano": 24.95,
+    "Roma": 25.63
+  },
+  {
+    "date": "2023-09",
+    "Reggio-Calabria": 24.31,
+    "Milano": 20.84,
+    "Roma": 23.06
+  },
+  {
+    "date": "2023-10",
+    "Reggio-Calabria": 22.23,
+    "Milano": 16.75,
+    "Roma": 20.05
+  },
+  {
+    "date": "2023-11",
+    "Reggio-Calabria": 17.61,
+    "Milano": 8.21,
+    "Roma": 13.4
+  },
+  {
+    "date": "2023-12",
+    "Reggio-Calabria": 14.1,
+    "Milano": 5.09,
+    "Roma": 10.03
+  },
+  {
+    "date": "2024-01",
+    "Reggio-Calabria": 12.57,
+    "Milano": 3.12,
+    "Roma": 9.17
+  },
+  {
+    "date": "2024-02",
+    "Reggio-Calabria": 13.29,
+    "Milano": 8.0,
+    "Roma": 10.57
+  },
+  {
+    "date": "2024-03",
+    "Reggio-Calabria": 14.09,
+    "Milano": 10.48,
+    "Roma": 12.33
+  },
+  {
+    "date": "2024-04",
+    "Reggio-Calabria": 16.43,
+    "Milano": 13.16,
+    "Roma": 14.77
+  },
+  {
+    "date": "2024-05",
+    "Reggio-Calabria": 19.41,
+    "Milano": 16.61,
+    "Roma": 18.1
+  },
+  {
+    "date": "2024-06",
+    "Reggio-Calabria": 24.51,
+    "Milano": 20.84,
+    "Roma": 23.3
+  },
+  {
+    "date": "2024-07",
+    "Reggio-Calabria": 27.7,
+    "Milano": 24.92,
+    "Roma": 28.21
+  },
+  {
+    "date": "2024-08",
+    "Reggio-Calabria": 28.47,
+    "Milano": 26.07,
+    "Roma": 28.25
+  },
+  {
+    "date": "2024-09",
+    "Reggio-Calabria": 24.29,
+    "Milano": 18.91,
+    "Roma": 21.19
+  },
+  {
+    "date": "2024-10",
+    "Reggio-Calabria": 21.32,
+    "Milano": 15.17,
+    "Roma": 17.83
+  },
+  {
+    "date": "2024-11",
+    "Reggio-Calabria": 16.8,
+    "Milano": 7.35,
+    "Roma": 12.4
+  },
+  {
+    "date": "2024-12",
+    "Reggio-Calabria": 12.75,
+    "Milano": 3.92,
+    "Roma": 8.2
+  },
+  {
+    "date": "2025-01",
+    "Reggio-Calabria": 12.96,
+    "Milano": 4.47,
+    "Roma": 9.63
+  },
+  {
+    "date": "2025-02",
+    "Reggio-Calabria": 12.31,
+    "Milano": 6.12,
+    "Roma": 9.58
+  },
+  {
+    "date": "2025-03",
+    "Reggio-Calabria": 14.46,
+    "Milano": 10.25,
+    "Roma": 12.12
+  },
+  {
+    "date": "2025-04",
+    "Reggio-Calabria": 15.63,
+    "Milano": 14.83,
+    "Roma": 14.66
+  },
+  {
+    "date": "2025-05",
+    "Reggio-Calabria": 19.37,
+    "Milano": 18.09,
+    "Roma": 17.85
+  },
+  {
+    "date": "2025-06",
+    "Reggio-Calabria": 25.64,
+    "Milano": 26.33,
+    "Roma": 26.4
+  },
+  {
+    "date": "2025-07",
+    "Reggio-Calabria": 28.17,
+    "Milano": 24.41,
+    "Roma": 26.69
+  },
+  {
+    "date": "2025-08",
+    "Reggio-Calabria": 26.49,
+    "Milano": 24.32,
+    "Roma": 26.43
+  },
+  {
+    "date": "2025-09",
+    "Reggio-Calabria": 24.39,
+    "Milano": 19.24,
+    "Roma": 21.69
+  },
+  {
+    "date": "2025-10",
+    "Reggio-Calabria": 19.5,
+    "Milano": 14.09,
+    "Roma": 16.75
+  },
+  {
+    "date": "2025-11",
+    "Reggio-Calabria": 15.88,
+    "Milano": 7.97,
+    "Roma": 12.0
+  },
+  {
+    "date": "2025-12",
+    "Reggio-Calabria": 13.85,
+    "Milano": 6.19,
+    "Roma": 9.07
+  },
+  {
+    "date": "2026-01",
+    "Reggio-Calabria": 12.26,
+    "Milano": 3.38,
+    "Roma": 8.74
+  },
+  {
+    "date": "2026-02",
+    "Reggio-Calabria": 13.23,
+    "Milano": 8.02,
+    "Roma": 10.77
+  },
+  {
+    "date": "2026-03",
+    "Reggio-Calabria": 13.0,
+    "Milano": 10.88,
+    "Roma": 11.69
+  },
+  {
+    "date": "2026-04",
+    "Reggio-Calabria": 16.38,
+    "Milano": 17.06,
+    "Roma": 16.03
+  },
+  {
+    "date": "2026-05",
+    "Reggio-Calabria": 19.96,
+    "Milano": 20.23,
+    "Roma": 19.33
+  },
+  {
+    "date": "2026-06",
+    "Reggio-Calabria": 26.0,
+    "Milano": 26.68,
+    "Roma": 26.17
+  },
+  {
+    "date": "2026-07",
+    "Reggio-Calabria": 29.08,
+    "Milano": 28.37,
+    "Roma": 29.02
+  },
+  {
+    "date": "2026-08",
+    "Reggio-Calabria": 29.83,
+    "Milano": 30.56,
+    "Roma": 29.97
+  }
+]
