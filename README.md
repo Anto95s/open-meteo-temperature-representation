@@ -4,6 +4,8 @@ A simple Python project for processing historical temperature data from Open-Met
 
 The project uses daily temperature data from 1940 onwards, calculates monthly averages, and generates charts comparing cities over time.
 
+<img width="1440" height="600" alt="Result" src="https://github.com/user-attachments/assets/e9f922e9-342c-40ae-97a7-44075d1b1a67" />
+
 ## Getting Started
 
 ### 1. Install dependencies
@@ -37,7 +39,9 @@ json-data/
 
 Run the extraction script:
 
+```
 python extract-cities-weather-data.py
+```
 
 The script reads the daily temperature data from all city JSON files and calculates the average temperature for each month and year.
 
@@ -49,8 +53,9 @@ json-data/temperatures_monthly.json
 ### 4. Generate the chart
 
 Run the visualization script:
-
-python plot-temperatures.py
+```
+python3 graph-representation.py
+```
 
 The chart displays a separate line for each city.
 
