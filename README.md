@@ -12,8 +12,9 @@ Install the required Python packages with:
 
 ```bash
 pip install -r requirements.txt
+```
 
-2. Download the JSON data
+### 2. Download the JSON data
 
 Open the following Open-Meteo URL in your browser:
 
@@ -25,12 +26,14 @@ Save the returned JSON file inside the json-data folder.
 
 The filename is used as the city name. For example:
 
+```
 json-data/
 ├── Milan.json
 ├── Rome.json
 ├── Berlin.json
 └── Paris.json
-3. Extract the monthly data
+```
+### 3. Extract the monthly data
 
 Run the extraction script:
 
@@ -39,9 +42,11 @@ python extract-cities-weather-data.py
 The script reads the daily temperature data from all city JSON files and calculates the average temperature for each month and year.
 
 It generates:
-
+```
 json-data/temperatures_monthly.json
-4. Generate the chart
+```
+
+### 4. Generate the chart
 
 Run the visualization script:
 
